@@ -52,6 +52,26 @@ React frontend → FastAPI backend → PostgreSQL → RailRadar REST API.
 - Frontend: `npm run build` and `npm run lint` clean.
 - Pending: **Phase 3 — final deployment configuration and execution.**
 
+### Live API end-to-end test
+
+The pytest suite mocks RailRadar. `backend/scripts/live_e2e_test.py` does the opposite — it
+drives a running backend against the **real** provider. Start the backend with
+`DEMO_MODE=False`, then from `backend/`:
+
+```bash
+../.venv/bin/python scripts/live_e2e_test.py
+```
+
+It discovers a currently-live train, picks a station RailRadar reports ≥10 minutes late, runs
+the full check-delay → certificate → public-verify → PDF flow, then **independently re-fetches
+live status** to prove the delay on the issued certificate matches RailRadar's observed
+timestamps. It also confirms a sub-10-minute journey is refused and that no certificate is
+persisted for it.
+
+Costs about 4 RailRadar requests per run and aborts if the monthly balance falls below 20
+(`--min-quota`). Off-peak there may be no train late enough to certify — RailRadar only
+certifies observed data, so that is correct behaviour, not a failure.
+
 ## 4. Production Deployment Requirements
 
 - **HTTPS:** reverse proxy (e.g. Nginx + Let's Encrypt) for SSL termination in front of FastAPI.
