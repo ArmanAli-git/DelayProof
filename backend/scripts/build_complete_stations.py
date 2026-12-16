@@ -2,7 +2,7 @@ import json
 from pathlib import Path
 
 def get_complete_stations():
-    base_path = Path(__file__).resolve().parent / "app" / "data" / "stations.json"
+    base_path = Path(__file__).resolve().parent.parent / "app" / "data" / "stations.json"
     existing = json.load(open(base_path, "r", encoding="utf-8"))
 
     seen = {}

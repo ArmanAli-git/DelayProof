@@ -6,11 +6,12 @@ Train Delay Certificate Platform (DelayProof) generates verifiable certificates 
 
 React frontend → FastAPI backend → PostgreSQL → RailRadar REST API.
 
-- **Frontend (`frontend/app/`):** React 19, Vite, Tailwind CSS 4, Lucide icons. Pages: dashboard, certificate generation, certificate list, public verification.
-- **Backend (`backend/backend/`):** FastAPI + SQLAlchemy.
+- **Frontend (`frontend/`):** React 19, Vite, Tailwind CSS 4, Lucide icons. Pages: dashboard, certificate generation, certificate list, public verification.
+- **Backend (`backend/`):** FastAPI + SQLAlchemy.
   - `app/routes/` — endpoints: `/api/check-delay`, `/api/delays`, `/api/certificates`, `/api/verify/{id}`, `/api/stations`.
   - `app/services/` — `delay_service` (RailRadar verification + delay math), `certificate_service` (issuance, eligibility, verification), `pdf_service` (ReportLab), `qr_service`, `railradar_client`.
   - `app/models.py` — `DelayRecord`, `DelayCertificate`.
+  - `scripts/` — dev tools (station dataset builder, live RailRadar API smoke test).
 - **External data:** RailRadar REST API (live train status). Provider endpoint reference converted to Markdown lives in `docs/`.
 
 ## RailRadar Integration Rules
@@ -25,29 +26,29 @@ React frontend → FastAPI backend → PostgreSQL → RailRadar REST API.
 
 **Backend (uv, no Docker required):**
 
-1. From the project root: `uv venv && uv pip install -r backend/backend/requirements.txt`
-2. `cp backend/backend/.env.example backend/backend/.env` and configure it. For a non-Docker run set `POSTGRES_HOST=localhost` (needs a local PostgreSQL), or use a dev database via `DATABASE_URL` (e.g. `sqlite:///./dev.db` — dev only; tests use in-memory SQLite).
-3. `source .venv/bin/activate`, then from `backend/backend/`: `uvicorn app.main:app --reload`
+1. From the project root: `uv venv && uv pip install -r backend/requirements.txt`
+2. `cp backend/.env.example backend/.env` and configure it. For a non-Docker run set `POSTGRES_HOST=localhost` (needs a local PostgreSQL), or use a dev database via `DATABASE_URL` (e.g. `sqlite:///./dev.db` — dev only; tests use in-memory SQLite).
+3. `source .venv/bin/activate`, then from `backend/`: `uvicorn app.main:app --reload`
 
 **Backend (Docker):**
 
-1. Navigate to `backend/backend/`, copy `.env.example` to `.env`, configure `POSTGRES_*` and `RAILRADAR_API_KEY`.
+1. Navigate to `backend/`, copy `.env.example` to `.env`, configure `POSTGRES_*` and `RAILRADAR_API_KEY`.
 2. `docker-compose up` (backend on :8000, PostgreSQL 16).
 
 **Frontend:**
 
-1. Navigate to `frontend/app/`.
+1. Navigate to `frontend/`.
 2. `npm install`
-3. `npm run dev` (set `VITE_API_BASE_URL` in `frontend/app/.env` if the API is not on `http://127.0.0.1:8000`).
+3. `npm run dev` (set `VITE_API_BASE_URL` in `frontend/.env` if the API is not on `http://127.0.0.1:8000`).
 
 ## 2. Demo Mode Setup
 
-- To run without a RailRadar API key: set `DEMO_MODE=True` in `backend/backend/.env` and restart the backend.
+- To run without a RailRadar API key: set `DEMO_MODE=True` in `backend/.env` and restart the backend.
 - Demo certificates are explicitly labelled "DEMO / MOCK VERIFIED" in PDFs and system logs and are distinguished from real railway-verified records.
 
 ## 3. Project Status
 
-- Backend: **54 pytest tests passing** (mocked RailRadar scenarios, certificate/PDF/QR, demo-vs-real separation, fail-closed config errors).
+- Backend: **54 pytest tests passing** (mocked RailRadar scenarios, certificate/PDF/QR, demo-vs-real separation, fail-closed config errors) — run from `backend/`: `uv run pytest tests/`.
 - Frontend: `npm run build` and `npm run lint` clean.
 - Pending: **Phase 3 — final deployment configuration and execution.**
 
