@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+*.sqlite3
+*.db
+pgdata/
+
+# Node / frontend build output
+node_modules/
+dist/
+*.log
+logs/
+
+# Env & secrets (never commit, keep examples)
+.env
+.env.*
+!.env.example
+
+# Generated artifacts
+generated_certificates/
+*.pdf
+
+# Tool state
+.impeccable/
+
+# Editor & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Dev-framework runtime
+.dev-framework/

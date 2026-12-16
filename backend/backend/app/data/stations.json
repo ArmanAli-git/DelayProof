@@ -1,0 +1,2984 @@
+[
+  {
+    "code": "ABR",
+    "name": "Abu Road",
+    "city": "Abu Road",
+    "state": "Rajasthan"
+  },
+  {
+    "code": "ACOI",
+    "name": "Allahabad Chheoki",
+    "city": "Prayagraj",
+    "state": "Uttar Pradesh"
+  },
+  {
+    "code": "ADH",
+    "name": "Andheri",
+    "city": "Mumbai",
+    "state": "Maharashtra"
+  },
+  {
+    "code": "ADI",
+    "name": "Ahmedabad Junction",
+    "city": "Ahmedabad",
+    "state": "Gujarat"
+  },
+  {
+    "code": "ADRA",
+    "name": "Adra Junction",
+    "city": "Adra",
+    "state": "West Bengal"
+  },
+  {
+    "code": "AGC",
+    "name": "Agra Cantt",
+    "city": "Agra",
+    "state": "Uttar Pradesh"
+  },
+  {
+    "code": "AGTL",
+    "name": "Agartala",
+    "city": "Agartala",
+    "state": "Tripura"
+  },
+  {
+    "code": "AII",
+    "name": "Ajmer Junction",
+    "city": "Ajmer",
+    "state": "Rajasthan"
+  },
+  {
+    "code": "AK",
+    "name": "Akola Junction",
+    "city": "Akola",
+    "state": "Maharashtra"
+  },
+  {
+    "code": "AKP",
+    "name": "Anakapalle",
+    "city": "Anakapalle",
+    "state": "Andhra Pradesh"
+  },
+  {
+    "code": "ALJN",
+    "name": "Aligarh Junction",
+    "city": "Aligarh",
+    "state": "Uttar Pradesh"
+  },
+  {
+    "code": "ALLP",
+    "name": "Alappuzha",
+    "city": "Alappuzha",
+    "state": "Kerala"
+  },
+  {
+    "code": "ALU",
+    "name": "Alipurduar",
+    "city": "Alipurduar",
+    "state": "West Bengal"
+  },
+  {
+    "code": "AME",
+    "name": "Amethi",
+    "city": "Amethi",
+    "state": "Uttar Pradesh"
+  },
+  {
+    "code": "AMH",
+    "name": "Azamgarh",
+    "city": "Azamgarh",
+    "state": "Uttar Pradesh"
+  },
+  {
+    "code": "ANDN",
+    "name": "Anand Nagar Junction",
+    "city": "Anand Nagar",
+    "state": "Uttar Pradesh"
+  },
+  {
+    "code": "ANG",
+    "name": "Ahilyanagar",
+    "city": "Ahilyanagar",
+    "state": "Maharashtra"
+  },
+  {
+    "code": "ANGL",
+    "name": "Angul",
+    "city": "Angul",
+    "state": "Odisha"
+  },
+  {
+    "code": "ANKL",
+    "name": "Ankola",
+    "city": "Ankola",
+    "state": "Karnataka"
+  },
+  {
+    "code": "ANND",
+    "name": "Anand Junction",
+    "city": "Anand",
+    "state": "Gujarat"
+  },
+  {
+    "code": "ANV",
+    "name": "Anaparti",
+    "city": "Anaparti",
+    "state": "Andhra Pradesh"
+  },
+  {
+    "code": "ANVT",
+    "name": "Anand Vihar Terminal",
+    "city": "New Delhi",
+    "state": "Delhi"
+  },
+  {
+    "code": "APDJ",
+    "name": "Alipur Duar Junction",
+    "city": "Alipurduar",
+    "state": "West Bengal"
+  },
+  {
+    "code": "ARA",
+    "name": "Ara Junction",
+    "city": "Ara",
+    "state": "Bihar"
+  },
+  {
+    "code": "ARJ",
+    "name": "Aunrihar Junction",
+    "city": "Aunrihar",
+    "state": "Uttar Pradesh"
+  },
+  {
+    "code": "ARX",
+    "name": "Araria",
+    "city": "Araria",
+    "state": "Bihar"
+  },
+  {
+    "code": "ASK",
+    "name": "Arsikere Junction",
+    "city": "Arsikere",
+    "state": "Karnataka"
+  },
+  {
+    "code": "ASN",
+    "name": "Asansol Junction",
+    "city": "Asansol",
+    "state": "West Bengal"
+  },
+  {
+    "code": "ASR",
+    "name": "Amritsar Junction",
+    "city": "Amritsar",
+    "state": "Punjab"
+  },
+  {
+    "code": "ATNR",
+    "name": "Awatarnagar",
+    "city": "Awatarnagar",
+    "state": "Bihar"
+  },
+  {
+    "code": "AUBR",
+    "name": "Anugrah Narayan Road",
+    "city": "Aurangabad",
+    "state": "Bihar"
+  },
+  {
+    "code": "AVD",
+    "name": "Avadi",
+    "city": "Chennai",
+    "state": "Tamil Nadu"
+  },
+  {
+    "code": "AWB",
+    "name": "Chhatrapati Sambhajinagar",
+    "city": "Aurangabad",
+    "state": "Maharashtra"
+  },
+  {
+    "code": "AY",
+    "name": "Ayodhya Dham Junction",
+    "city": "Ayodhya",
+    "state": "Uttar Pradesh"
+  },
+  {
+    "code": "AZ",
+    "name": "Azimganj Junction",
+    "city": "Azimganj",
+    "state": "West Bengal"
+  },
+  {
+    "code": "BA",
+    "name": "Bandra",
+    "city": "Mumbai",
+    "state": "Maharashtra"
+  },
+  {
+    "code": "BALU",
+    "name": "Balugaon",
+    "city": "Balugaon",
+    "state": "Odisha"
+  },
+  {
+    "code": "BAM",
+    "name": "Brahmapur",
+    "city": "Berhampur",
+    "state": "Odisha"
+  },
+  {
+    "code": "BAND",
+    "name": "Banaswadi",
+    "city": "Bengaluru",
+    "state": "Karnataka"
+  },
+  {
+    "code": "BAY",
+    "name": "Ballari Junction",
+    "city": "Ballari",
+    "state": "Karnataka"
+  },
+  {
+    "code": "BBS",
+    "name": "Bhubaneswar",
+    "city": "Bhubaneswar",
+    "state": "Odisha"
+  },
+  {
+    "code": "BD",
+    "name": "Badnera Junction",
+    "city": "Amravati",
+    "state": "Maharashtra"
+  },
+  {
+    "code": "BDC",
+    "name": "Bandel Junction",
+    "city": "Bandel",
+    "state": "West Bengal"
+  },
+  {
+    "code": "BDTS",
+    "name": "Bandra Terminus",
+    "city": "Mumbai",
+    "state": "Maharashtra"
+  },
+  {
+    "code": "BE",
+    "name": "Bareilly Junction",
+    "city": "Bareilly",
+    "state": "Uttar Pradesh"
+  },
+  {
+    "code": "BER",
+    "name": "Beawar",
+    "city": "Beawar",
+    "state": "Rajasthan"
+  },
+  {
+    "code": "BGM",
+    "name": "Belagavi",
+    "city": "Belagavi",
+    "state": "Karnataka"
+  },
+  {
+    "code": "BGP",
+    "name": "Bhagalpur Junction",
+    "city": "Bhagalpur",
+    "state": "Bihar"
+  },
+  {
+    "code": "BGS",
+    "name": "Begusarai",
+    "city": "Begusarai",
+    "state": "Bihar"
+  },
+  {
+    "code": "BH",
+    "name": "Bharuch Junction",
+    "city": "Bharuch",
+    "state": "Gujarat"
+  },
+  {
+    "code": "BHC",
+    "name": "Bhadrak",
+    "city": "Bhadrak",
+    "state": "Odisha"
+  },
+  {
+    "code": "BHL",
+    "name": "Bhilwara",
+    "city": "Bhilwara",
+    "state": "Rajasthan"
+  },
+  {
+    "code": "BHP",
+    "name": "Bolpur Shantiniketan",
+    "city": "Bolpur",
+    "state": "West Bengal"
+  },
+  {
+    "code": "BHUJ",
+    "name": "Bhuj",
+    "city": "Bhuj",
+    "state": "Gujarat"
+  },
+  {
+    "code": "BIH",
+    "name": "Bairagarh",
+    "city": "Bhopal",
+    "state": "Madhya Pradesh"
+  },
+  {
+    "code": "BINA",
+    "name": "Bina Junction",
+    "city": "Bina",
+    "state": "Madhya Pradesh"
+  },
+  {
+    "code": "BJP",
+    "name": "Vijayapura",
+    "city": "Vijayapura",
+    "state": "Karnataka"
+  },
+  {
+    "code": "BJU",
+    "name": "Barauni Junction",
+    "city": "Barauni",
+    "state": "Bihar"
+  },
+  {
+    "code": "BKI",
+    "name": "Bandikui Junction",
+    "city": "Bandikui",
+    "state": "Rajasthan"
+  },
+  {
+    "code": "BKN",
+    "name": "Bikaner Junction",
+    "city": "Bikaner",
+    "state": "Rajasthan"
+  },
+  {
+    "code": "BKSC",
+    "name": "Bokaro Steel City",
+    "city": "Bokaro",
+    "state": "Jharkhand"
+  },
+  {
+    "code": "BL",
+    "name": "Valsad",
+    "city": "Valsad",
+    "state": "Gujarat"
+  },
+  {
+    "code": "BLDI",
+    "name": "Bhildi Junction",
+    "city": "Bhildi",
+    "state": "Gujarat"
+  },
+  {
+    "code": "BLGH",
+    "name": "Balurghat",
+    "city": "Balurghat",
+    "state": "West Bengal"
+  },
+  {
+    "code": "BLGT",
+    "name": "Balurghat",
+    "city": "Balurghat",
+    "state": "West Bengal"
+  },
+  {
+    "code": "BLP",
+    "name": "Balrampur",
+    "city": "Balrampur",
+    "state": "Uttar Pradesh"
+  },
+  {
+    "code": "BLS",
+    "name": "Baleshwar",
+    "city": "Balasore",
+    "state": "Odisha"
+  },
+  {
+    "code": "BLT",
+    "name": "Balotra",
+    "city": "Balotra",
+    "state": "Rajasthan"
+  },
+  {
+    "code": "BNC",
+    "name": "Bengaluru Cantt",
+    "city": "Bengaluru",
+    "state": "Karnataka"
+  },
+  {
+    "code": "BNDA",
+    "name": "Banda Junction",
+    "city": "Banda",
+    "state": "Uttar Pradesh"
+  },
+  {
+    "code": "BNW",
+    "name": "Bhiwani Junction",
+    "city": "Bhiwani",
+    "state": "Haryana"
+  },
+  {
+    "code": "BNY",
+    "name": "Barhni",
+    "city": "Barhni",
+    "state": "Uttar Pradesh"
+  },
+  {
+    "code": "BOE",
+    "name": "Barsoi Junction",
+    "city": "Barsoi",
+    "state": "Bihar"
+  },
+  {
+    "code": "BOL",
+    "name": "Bolpur Shantiniketan",
+    "city": "Bolpur",
+    "state": "West Bengal"
+  },
+  {
+    "code": "BPC",
+    "name": "Baharampur Court",
+    "city": "Berhampore",
+    "state": "West Bengal"
+  },
+  {
+    "code": "BPL",
+    "name": "Bhopal Junction",
+    "city": "Bhopal",
+    "state": "Madhya Pradesh"
+  },
+  {
+    "code": "BPRD",
+    "name": "Barpeta Road",
+    "city": "Barpeta",
+    "state": "Assam"
+  },
+  {
+    "code": "BRC",
+    "name": "Vadodara Junction",
+    "city": "Vadodara",
+    "state": "Gujarat"
+  },
+  {
+    "code": "BRKA",
+    "name": "Barkakana Junction",
+    "city": "Barkakana",
+    "state": "Jharkhand"
+  },
+  {
+    "code": "BSB",
+    "name": "Varanasi Junction",
+    "city": "Varanasi",
+    "state": "Uttar Pradesh"
+  },
+  {
+    "code": "BSBS",
+    "name": "Varanasi City",
+    "city": "Varanasi",
+    "state": "Uttar Pradesh"
+  },
+  {
+    "code": "BSL",
+    "name": "Bhusaval Junction",
+    "city": "Bhusaval",
+    "state": "Maharashtra"
+  },
+  {
+    "code": "BSP",
+    "name": "Bilaspur Junction",
+    "city": "Bilaspur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "code": "BSR",
+    "name": "Vasai Road",
+    "city": "Palghar",
+    "state": "Maharashtra"
+  },
+  {
+    "code": "BST",
+    "name": "Basti",
+    "city": "Basti",
+    "state": "Uttar Pradesh"
+  },
+  {
+    "code": "BSX",
+    "name": "Basar",
+    "city": "Basar",
+    "state": "Telangana"
+  },
+  {
+    "code": "BTE",
+    "name": "Bharatpur Junction",
+    "city": "Bharatpur",
+    "state": "Rajasthan"
+  },
+  {
+    "code": "BTH",
+    "name": "Bettiah",
+    "city": "Bettiah",
+    "state": "Bihar"
+  },
+  {
+    "code": "BTI",
+    "name": "Bathinda Junction",
+    "city": "Bathinda",
+    "state": "Punjab"
+  },
+  {
+    "code": "BTT",
+    "name": "Bhatni Junction",
+    "city": "Bhatni",
+    "state": "Uttar Pradesh"
+  },
+  {
+    "code": "BUI",
+    "name": "Ballia",
+    "city": "Ballia",
+    "state": "Uttar Pradesh"
+  },
+  {
+    "code": "BVH",
+    "name": "Ballabgarh",
+    "city": "Faridabad",
+    "state": "Haryana"
+  },
+  {
+    "code": "BVN",
+    "name": "Bhavnagar Terminus",
+    "city": "Bhavnagar",
+    "state": "Gujarat"
+  },
+  {
+    "code": "BVW",
+    "name": "Bhinmal",
+    "city": "Bhinmal",
+    "state": "Rajasthan"
+  },
+  {
+    "code": "BWN",
+    "name": "Barddhaman Junction",
+    "city": "Barddhaman",
+    "state": "West Bengal"
+  },
+  {
+    "code": "BWT",
+    "name": "Bangarapet Junction",
+    "city": "Bangarapet",
+    "state": "Karnataka"
+  },
+  {
+    "code": "BXR",
+    "name": "Buxar",
+    "city": "Buxar",
+    "state": "Bihar"
+  },
+  {
+    "code": "BY",
+    "name": "Byculla",
+    "city": "Mumbai",
+    "state": "Maharashtra"
+  },
+  {
+    "code": "BZA",
+    "name": "Vijayawada Junction",
+    "city": "Vijayawada",
+    "state": "Andhra Pradesh"
+  },
+  {
+    "code": "CAA",
+    "name": "Chakia",
+    "city": "Chakia",
+    "state": "Bihar"
+  },
+  {
+    "code": "CAN",
+    "name": "Kannur",
+    "city": "Kannur",
+    "state": "Kerala"
+  },
+  {
+    "code": "CAP",
+    "name": "Chatrapur",
+    "city": "Chatrapur",
+    "state": "Odisha"
+  },
+  {
+    "code": "CAR",
+    "name": "Chunar Junction",
+    "city": "Chunar",
+    "state": "Uttar Pradesh"
+  },
+  {
+    "code": "CBE",
+    "name": "Coimbatore Junction",
+    "city": "Coimbatore",
+    "state": "Tamil Nadu"
+  },
+  {
+    "code": "CDG",
+    "name": "Chandigarh",
+    "city": "Chandigarh",
+    "state": "Chandigarh"
+  },
+  {
+    "code": "CHE",
+    "name": "Srikakulam Road",
+    "city": "Srikakulam",
+    "state": "Andhra Pradesh"
+  },
+  {
+    "code": "CHG",
+    "name": "Chheharta",
+    "city": "Amritsar",
+    "state": "Punjab"
+  },
+  {
+    "code": "CKTD",
+    "name": "Chitrakoot Dham Karwi",
+    "city": "Chitrakoot",
+    "state": "Uttar Pradesh"
+  },
+  {
+    "code": "CLA",
+    "name": "Kurla",
+    "city": "Mumbai",
+    "state": "Maharashtra"
+  },
+  {
+    "code": "CLT",
+    "name": "Kozhikode",
+    "city": "Kozhikode",
+    "state": "Kerala"
+  },
+  {
+    "code": "CLX",
+    "name": "Chirala",
+    "city": "Chirala",
+    "state": "Andhra Pradesh"
+  },
+  {
+    "code": "CNB",
+    "name": "Kanpur Central",
+    "city": "Kanpur",
+    "state": "Uttar Pradesh"
+  },
+  {
+    "code": "CNGR",
+    "name": "Chengannur",
+    "city": "Chengannur",
+    "state": "Kerala"
+  },
+  {
+    "code": "COB",
+    "name": "Cooch Behar",
+    "city": "Cooch Behar",
+    "state": "West Bengal"
+  },
+  {
+    "code": "COM",
+    "name": "Chomu Samod",
+    "city": "Chomu",
+    "state": "Rajasthan"
+  },
+  {
+    "code": "CPJ",
+    "name": "Kaptanganj Junction",
+    "city": "Kaptanganj",
+    "state": "Uttar Pradesh"
+  },
+  {
+    "code": "CPR",
+    "name": "Chhapra Junction",
+    "city": "Chhapra",
+    "state": "Bihar"
+  },
+  {
+    "code": "CSMT",
+    "name": "Chhatrapati Shivaji Maharaj Terminus",
+    "city": "Mumbai",
+    "state": "Maharashtra"
+  },
+  {
+    "code": "CTC",
+    "name": "Cuttack",
+    "city": "Cuttack",
+    "state": "Odisha"
+  },
+  {
+    "code": "CTO",
+    "name": "Chittoor",
+    "city": "Chittoor",
+    "state": "Andhra Pradesh"
+  },
+  {
+    "code": "CUR",
+    "name": "Churu Junction",
+    "city": "Churu",
+    "state": "Rajasthan"
+  },
+  {
+    "code": "DBG",
+    "name": "Darbhanga Junction",
+    "city": "Darbhanga",
+    "state": "Bihar"
+  },
+  {
+    "code": "DBL",
+    "name": "Dabla",
+    "city": "Ballari",
+    "state": "Karnataka"
+  },
+  {
+    "code": "DBRG",
+    "name": "Dibrugarh",
+    "city": "Dibrugarh",
+    "state": "Assam"
+  },
+  {
+    "code": "DD",
+    "name": "Daund Junction",
+    "city": "Daund",
+    "state": "Maharashtra"
+  },
+  {
+    "code": "DDJ",
+    "name": "Dum Dum",
+    "city": "Kolkata",
+    "state": "West Bengal"
+  },
+  {
+    "code": "DDN",
+    "name": "Dehradun",
+    "city": "Dehradun",
+    "state": "Uttarakhand"
+  },
+  {
+    "code": "DDU",
+    "name": "Pt. Deen Dayal Upadhyaya Junction",
+    "city": "Mughalsarai",
+    "state": "Uttar Pradesh"
+  },
+  {
+    "code": "DEE",
+    "name": "Delhi Sarai Rohilla",
+    "city": "New Delhi",
+    "state": "Delhi"
+  },
+  {
+    "code": "DEOS",
+    "name": "Deoria Sadar",
+    "city": "Deoria",
+    "state": "Uttar Pradesh"
+  },
+  {
+    "code": "DGHA",
+    "name": "Digha",
+    "city": "Digha",
+    "state": "West Bengal"
+  },
+  {
+    "code": "DGR",
+    "name": "Durgapur",
+    "city": "Durgapur",
+    "state": "West Bengal"
+  },
+  {
+    "code": "DHN",
+    "name": "Dhanbad Junction",
+    "city": "Dhanbad",
+    "state": "Jharkhand"
+  },
+  {
+    "code": "DIM",
+    "name": "Dimapur",
+    "city": "Dimapur",
+    "state": "Nagaland"
+  },
+  {
+    "code": "DISA",
+    "name": "Deesa",
+    "city": "Deesa",
+    "state": "Gujarat"
+  },
+  {
+    "code": "DKJ",
+    "name": "Dornakal Junction",
+    "city": "Dornakal",
+    "state": "Telangana"
+  },
+  {
+    "code": "DLI",
+    "name": "Old Delhi Junction",
+    "city": "New Delhi",
+    "state": "Delhi"
+  },
+  {
+    "code": "DLK",
+    "name": "Dalkhola",
+    "city": "Dalkhola",
+    "state": "West Bengal"
+  },
+  {
+    "code": "DMV",
+    "name": "Dimapur",
+    "city": "Dimapur",
+    "state": "Nagaland"
+  },
+  {
+    "code": "DNR",
+    "name": "Danapur",
+    "city": "Patna",
+    "state": "Bihar"
+  },
+  {
+    "code": "DO",
+    "name": "Dausa",
+    "city": "Dausa",
+    "state": "Rajasthan"
+  },
+  {
+    "code": "DOKI",
+    "name": "Delhi Kishanganj",
+    "city": "New Delhi",
+    "state": "Delhi"
+  },
+  {
+    "code": "DOS",
+    "name": "Dehri On Sone",
+    "city": "Dehri",
+    "state": "Bihar"
+  },
+  {
+    "code": "DPA",
+    "name": "Durgapura",
+    "city": "Jaipur",
+    "state": "Rajasthan"
+  },
+  {
+    "code": "DPC",
+    "name": "Durgachak",
+    "city": "Haldia",
+    "state": "West Bengal"
+  },
+  {
+    "code": "DQN",
+    "name": "Dhanera",
+    "city": "Dhanera",
+    "state": "Gujarat"
+  },
+  {
+    "code": "DR",
+    "name": "Dadar Central",
+    "city": "Mumbai",
+    "state": "Maharashtra"
+  },
+  {
+    "code": "DRD",
+    "name": "Dahanu Road",
+    "city": "Palghar",
+    "state": "Maharashtra"
+  },
+  {
+    "code": "DSA",
+    "name": "Delhi Shahdara",
+    "city": "New Delhi",
+    "state": "Delhi"
+  },
+  {
+    "code": "DTO",
+    "name": "Daltonganj",
+    "city": "Daltonganj",
+    "state": "Jharkhand"
+  },
+  {
+    "code": "DURG",
+    "name": "Durg Junction",
+    "city": "Durg",
+    "state": "Chhattisgarh"
+  },
+  {
+    "code": "DVD",
+    "name": "Duvvada",
+    "city": "Visakhapatnam",
+    "state": "Andhra Pradesh"
+  },
+  {
+    "code": "DVG",
+    "name": "Davangere",
+    "city": "Davangere",
+    "state": "Karnataka"
+  },
+  {
+    "code": "DWKA",
+    "name": "Dwarka",
+    "city": "Dwarka",
+    "state": "Gujarat"
+  },
+  {
+    "code": "DWR",
+    "name": "Dharwad",
+    "city": "Dharwad",
+    "state": "Karnataka"
+  },
+  {
+    "code": "ED",
+    "name": "Erode Junction",
+    "city": "Erode",
+    "state": "Tamil Nadu"
+  },
+  {
+    "code": "EE",
+    "name": "Eluru",
+    "city": "Eluru",
+    "state": "Andhra Pradesh"
+  },
+  {
+    "code": "ELM",
+    "name": "Elamanchili",
+    "city": "Elamanchili",
+    "state": "Andhra Pradesh"
+  },
+  {
+    "code": "ERN",
+    "name": "Ernakulam Town",
+    "city": "Kochi",
+    "state": "Kerala"
+  },
+  {
+    "code": "ERS",
+    "name": "Ernakulam Junction",
+    "city": "Kochi",
+    "state": "Kerala"
+  },
+  {
+    "code": "ET",
+    "name": "Itarsi Junction",
+    "city": "Itarsi",
+    "state": "Madhya Pradesh"
+  },
+  {
+    "code": "FA",
+    "name": "Falna",
+    "city": "Falna",
+    "state": "Rajasthan"
+  },
+  {
+    "code": "FD",
+    "name": "Faizabad Junction",
+    "city": "Ayodhya",
+    "state": "Uttar Pradesh"
+  },
+  {
+    "code": "FDB",
+    "name": "Faridabad",
+    "city": "Faridabad",
+    "state": "Haryana"
+  },
+  {
+    "code": "FKG",
+    "name": "Furkating Junction",
+    "city": "Furkating",
+    "state": "Assam"
+  },
+  {
+    "code": "FL",
+    "name": "Phulera Junction",
+    "city": "Phulera",
+    "state": "Rajasthan"
+  },
+  {
+    "code": "FZR",
+    "name": "Firozpur Cantt Junction",
+    "city": "Firozpur",
+    "state": "Punjab"
+  },
+  {
+    "code": "GAYA",
+    "name": "Gaya Junction",
+    "city": "Gaya",
+    "state": "Bihar"
+  },
+  {
+    "code": "GBQ",
+    "name": "Gevra Road",
+    "city": "Korba",
+    "state": "Chhattisgarh"
+  },
+  {
+    "code": "GC",
+    "name": "Ghatkopar",
+    "city": "Mumbai",
+    "state": "Maharashtra"
+  },
+  {
+    "code": "GCT",
+    "name": "Ghazipur City",
+    "city": "Ghazipur",
+    "state": "Uttar Pradesh"
+  },
+  {
+    "code": "GD",
+    "name": "Gonda Junction",
+    "city": "Gonda",
+    "state": "Uttar Pradesh"
+  },
+  {
+    "code": "GDG",
+    "name": "Gadag Junction",
+    "city": "Gadag",
+    "state": "Karnataka"
+  },
+  {
+    "code": "GDR",
+    "name": "Gudur Junction",
+    "city": "Gudur",
+    "state": "Andhra Pradesh"
+  },
+  {
+    "code": "GGB",
+    "name": "Garh Harsaru",
+    "city": "Gurugram",
+    "state": "Haryana"
+  },
+  {
+    "code": "GGN",
+    "name": "Gurugram",
+    "city": "Gurugram",
+    "state": "Haryana"
+  },
+  {
+    "code": "GHD",
+    "name": "Garhwa Road Junction",
+    "city": "Garhwa",
+    "state": "Jharkhand"
+  },
+  {
+    "code": "GHY",
+    "name": "Guwahati",
+    "city": "Guwahati",
+    "state": "Assam"
+  },
+  {
+    "code": "GIMB",
+    "name": "Gandhidham Junction",
+    "city": "Gandhidham",
+    "state": "Gujarat"
+  },
+  {
+    "code": "GKP",
+    "name": "Gorakhpur Junction",
+    "city": "Gorakhpur",
+    "state": "Uttar Pradesh"
+  },
+  {
+    "code": "GMO",
+    "name": "Netaji SC Bose Gomoh",
+    "city": "Gomoh",
+    "state": "Jharkhand"
+  },
+  {
+    "code": "GNT",
+    "name": "Guntur Junction",
+    "city": "Guntur",
+    "state": "Andhra Pradesh"
+  },
+  {
+    "code": "GPB",
+    "name": "Ghatprabha",
+    "city": "Ghatprabha",
+    "state": "Karnataka"
+  },
+  {
+    "code": "GR",
+    "name": "Kalaburagi",
+    "city": "Kalaburagi",
+    "state": "Karnataka"
+  },
+  {
+    "code": "GTJT",
+    "name": "Getor Jagatpura",
+    "city": "Jaipur",
+    "state": "Rajasthan"
+  },
+  {
+    "code": "GTL",
+    "name": "Guntakal Junction",
+    "city": "Guntakal",
+    "state": "Andhra Pradesh"
+  },
+  {
+    "code": "GWL",
+    "name": "Gwalior Junction",
+    "city": "Gwalior",
+    "state": "Madhya Pradesh"
+  },
+  {
+    "code": "HBJ",
+    "name": "Habibganj",
+    "city": "Bhopal",
+    "state": "Madhya Pradesh"
+  },
+  {
+    "code": "HD",
+    "name": "Harda",
+    "city": "Harda",
+    "state": "Madhya Pradesh"
+  },
+  {
+    "code": "HDB",
+    "name": "Haldibari",
+    "city": "Haldibari",
+    "state": "West Bengal"
+  },
+  {
+    "code": "HDW",
+    "name": "Haldwani",
+    "city": "Haldwani",
+    "state": "Uttarakhand"
+  },
+  {
+    "code": "HJP",
+    "name": "Hajipur Junction",
+    "city": "Hajipur",
+    "state": "Bihar"
+  },
+  {
+    "code": "HLZ",
+    "name": "Haldia",
+    "city": "Haldia",
+    "state": "West Bengal"
+  },
+  {
+    "code": "HMH",
+    "name": "Hanumangarh Junction",
+    "city": "Hanumangarh",
+    "state": "Rajasthan"
+  },
+  {
+    "code": "HPT",
+    "name": "Hosapete Junction",
+    "city": "Hosapete",
+    "state": "Karnataka"
+  },
+  {
+    "code": "HRI",
+    "name": "Hardoi",
+    "city": "Hardoi",
+    "state": "Uttar Pradesh"
+  },
+  {
+    "code": "HRR",
+    "name": "Harihar",
+    "city": "Harihar",
+    "state": "Karnataka"
+  },
+  {
+    "code": "HSR",
+    "name": "Hisar Junction",
+    "city": "Hisar",
+    "state": "Haryana"
+  },
+  {
+    "code": "HTE",
+    "name": "Hatia",
+    "city": "Ranchi",
+    "state": "Jharkhand"
+  },
+  {
+    "code": "HVR",
+    "name": "Haveri",
+    "city": "Haveri",
+    "state": "Karnataka"
+  },
+  {
+    "code": "HW",
+    "name": "Haridwar",
+    "city": "Haridwar",
+    "state": "Uttarakhand"
+  },
+  {
+    "code": "HWH",
+    "name": "Howrah Junction",
+    "city": "Howrah",
+    "state": "West Bengal"
+  },
+  {
+    "code": "HYB",
+    "name": "Hyderabad Deccan",
+    "city": "Hyderabad",
+    "state": "Telangana"
+  },
+  {
+    "code": "INDB",
+    "name": "Indore Junction",
+    "city": "Indore",
+    "state": "Madhya Pradesh"
+  },
+  {
+    "code": "JAL",
+    "name": "Jalore",
+    "city": "Jalore",
+    "state": "Rajasthan"
+  },
+  {
+    "code": "JALNA",
+    "name": "Jalna",
+    "city": "Jalna",
+    "state": "Maharashtra"
+  },
+  {
+    "code": "JAM",
+    "name": "Jamnagar",
+    "city": "Jamnagar",
+    "state": "Gujarat"
+  },
+  {
+    "code": "JAO",
+    "name": "Jaora",
+    "city": "Jaora",
+    "state": "Madhya Pradesh"
+  },
+  {
+    "code": "JAT",
+    "name": "Jammu Tawi",
+    "city": "Jammu",
+    "state": "Jammu and Kashmir"
+  },
+  {
+    "code": "JBN",
+    "name": "Jogbani",
+    "city": "Jogbani",
+    "state": "Bihar"
+  },
+  {
+    "code": "JBP",
+    "name": "Jabalpur",
+    "city": "Jabalpur",
+    "state": "Madhya Pradesh"
+  },
+  {
+    "code": "JHD",
+    "name": "Jehanabad",
+    "city": "Jehanabad",
+    "state": "Bihar"
+  },
+  {
+    "code": "JHL",
+    "name": "Jind Junction",
+    "city": "Jind",
+    "state": "Haryana"
+  },
+  {
+    "code": "JHS",
+    "name": "Jhansi Junction",
+    "city": "Jhansi",
+    "state": "Uttar Pradesh"
+  },
+  {
+    "code": "JJE",
+    "name": "Jhajha",
+    "city": "Jhajha",
+    "state": "Bihar"
+  },
+  {
+    "code": "JJKR",
+    "name": "Jajpur Keonjhar Road",
+    "city": "Jajpur",
+    "state": "Odisha"
+  },
+  {
+    "code": "JL",
+    "name": "Jalgaon Junction",
+    "city": "Jalgaon",
+    "state": "Maharashtra"
+  },
+  {
+    "code": "JMP",
+    "name": "Jamalpur Junction",
+    "city": "Jamalpur",
+    "state": "Bihar"
+  },
+  {
+    "code": "JNU",
+    "name": "Jaunpur Junction",
+    "city": "Jaunpur",
+    "state": "Uttar Pradesh"
+  },
+  {
+    "code": "JOB",
+    "name": "Asalpur Jobner",
+    "city": "Jobner",
+    "state": "Rajasthan"
+  },
+  {
+    "code": "JOP",
+    "name": "Jaunpur City",
+    "city": "Jaunpur",
+    "state": "Uttar Pradesh"
+  },
+  {
+    "code": "JORAT",
+    "name": "Mariani Junction",
+    "city": "Jorhat",
+    "state": "Assam"
+  },
+  {
+    "code": "JP",
+    "name": "Jaipur Junction",
+    "city": "Jaipur",
+    "state": "Rajasthan"
+  },
+  {
+    "code": "JRLE",
+    "name": "Jangipur Road",
+    "city": "Jangipur",
+    "state": "West Bengal"
+  },
+  {
+    "code": "JSG",
+    "name": "Jharsuguda Junction",
+    "city": "Jharsuguda",
+    "state": "Odisha"
+  },
+  {
+    "code": "JSM",
+    "name": "Jaisalmer",
+    "city": "Jaisalmer",
+    "state": "Rajasthan"
+  },
+  {
+    "code": "JSME",
+    "name": "Jasidih Junction",
+    "city": "Jasidih",
+    "state": "Jharkhand"
+  },
+  {
+    "code": "JTJ",
+    "name": "Jolarpettai Junction",
+    "city": "Jolarpettai",
+    "state": "Tamil Nadu"
+  },
+  {
+    "code": "JU",
+    "name": "Jodhpur Junction",
+    "city": "Jodhpur",
+    "state": "Rajasthan"
+  },
+  {
+    "code": "JUC",
+    "name": "Jalandhar City Junction",
+    "city": "Jalandhar",
+    "state": "Punjab"
+  },
+  {
+    "code": "JWP",
+    "name": "Jwalapur",
+    "city": "Haridwar",
+    "state": "Uttarakhand"
+  },
+  {
+    "code": "KAWR",
+    "name": "Karwar",
+    "city": "Karwar",
+    "state": "Karnataka"
+  },
+  {
+    "code": "KCG",
+    "name": "Kacheguda",
+    "city": "Hyderabad",
+    "state": "Telangana"
+  },
+  {
+    "code": "KDP",
+    "name": "Kadapa",
+    "city": "Kadapa",
+    "state": "Andhra Pradesh"
+  },
+  {
+    "code": "KEI",
+    "name": "Kashi",
+    "city": "Varanasi",
+    "state": "Uttar Pradesh"
+  },
+  {
+    "code": "KGG",
+    "name": "Khagaria Junction",
+    "city": "Khagaria",
+    "state": "Bihar"
+  },
+  {
+    "code": "KGM",
+    "name": "Kathgodam",
+    "city": "Haldwani",
+    "state": "Uttarakhand"
+  },
+  {
+    "code": "KGP",
+    "name": "Kharagpur Junction",
+    "city": "Kharagpur",
+    "state": "West Bengal"
+  },
+  {
+    "code": "KGQ",
+    "name": "Kasaragod",
+    "city": "Kasaragod",
+    "state": "Kerala"
+  },
+  {
+    "code": "KHANDWA",
+    "name": "Khandwa Junction",
+    "city": "Khandwa",
+    "state": "Madhya Pradesh"
+  },
+  {
+    "code": "KHM",
+    "name": "Khamanon",
+    "city": "Khamanon",
+    "state": "Punjab"
+  },
+  {
+    "code": "KIR",
+    "name": "Katihar Junction",
+    "city": "Katihar",
+    "state": "Bihar"
+  },
+  {
+    "code": "KIUL",
+    "name": "Kiul Junction",
+    "city": "Kiul",
+    "state": "Bihar"
+  },
+  {
+    "code": "KJM",
+    "name": "Krishnarajapuram",
+    "city": "Bengaluru",
+    "state": "Karnataka"
+  },
+  {
+    "code": "KJT",
+    "name": "Karjat",
+    "city": "Karjat",
+    "state": "Maharashtra"
+  },
+  {
+    "code": "KKDE",
+    "name": "Kurukshetra Junction",
+    "city": "Kurukshetra",
+    "state": "Haryana"
+  },
+  {
+    "code": "KKDI",
+    "name": "Karaikkudi Junction",
+    "city": "Karaikudi",
+    "state": "Tamil Nadu"
+  },
+  {
+    "code": "KLD",
+    "name": "Khalilabad",
+    "city": "Khalilabad",
+    "state": "Uttar Pradesh"
+  },
+  {
+    "code": "KLK",
+    "name": "Kalka",
+    "city": "Kalka",
+    "state": "Haryana"
+  },
+  {
+    "code": "KMC",
+    "name": "Kamareddi",
+    "city": "Kamareddi",
+    "state": "Telangana"
+  },
+  {
+    "code": "KMT",
+    "name": "Khammam",
+    "city": "Khammam",
+    "state": "Telangana"
+  },
+  {
+    "code": "KMZ",
+    "name": "Katni Murwara",
+    "city": "Katni",
+    "state": "Madhya Pradesh"
+  },
+  {
+    "code": "KNJ",
+    "name": "Krishnanagar City Junction",
+    "city": "Krishnanagar",
+    "state": "West Bengal"
+  },
+  {
+    "code": "KNN",
+    "name": "Khanna",
+    "city": "Khanna",
+    "state": "Punjab"
+  },
+  {
+    "code": "KNW",
+    "name": "Khandwa Junction",
+    "city": "Khandwa",
+    "state": "Madhya Pradesh"
+  },
+  {
+    "code": "KOAA",
+    "name": "Kolkata",
+    "city": "Kolkata",
+    "state": "West Bengal"
+  },
+  {
+    "code": "KOLH",
+    "name": "KOLHAPUR C Shahu Maharaj",
+    "city": "Kolhapur",
+    "state": "Maharashtra"
+  },
+  {
+    "code": "KOTA",
+    "name": "Kota Junction",
+    "city": "Kota",
+    "state": "Rajasthan"
+  },
+  {
+    "code": "KPD",
+    "name": "Katpadi Junction",
+    "city": "Vellore",
+    "state": "Tamil Nadu"
+  },
+  {
+    "code": "KPG",
+    "name": "Kopargaon",
+    "city": "Kopargaon",
+    "state": "Maharashtra"
+  },
+  {
+    "code": "KPN",
+    "name": "Kuppam",
+    "city": "Kuppam",
+    "state": "Andhra Pradesh"
+  },
+  {
+    "code": "KSG",
+    "name": "Kishangarh",
+    "city": "Kishangarh",
+    "state": "Rajasthan"
+  },
+  {
+    "code": "KSNG",
+    "name": "Kesinga",
+    "city": "Kesinga",
+    "state": "Odisha"
+  },
+  {
+    "code": "KTE",
+    "name": "Katni Junction",
+    "city": "Katni",
+    "state": "Madhya Pradesh"
+  },
+  {
+    "code": "KTW",
+    "name": "Kotdwara",
+    "city": "Kotdwara",
+    "state": "Uttarakhand"
+  },
+  {
+    "code": "KTYM",
+    "name": "Kottayam",
+    "city": "Kottayam",
+    "state": "Kerala"
+  },
+  {
+    "code": "KUH",
+    "name": "Khachrod",
+    "city": "Khachrod",
+    "state": "Madhya Pradesh"
+  },
+  {
+    "code": "KUN",
+    "name": "Karnal",
+    "city": "Karnal",
+    "state": "Haryana"
+  },
+  {
+    "code": "KUR",
+    "name": "Khurda Road Junction",
+    "city": "Khurda",
+    "state": "Odisha"
+  },
+  {
+    "code": "KWAE",
+    "name": "Katwa Junction",
+    "city": "Katwa",
+    "state": "West Bengal"
+  },
+  {
+    "code": "KWMG",
+    "name": "Khairthal",
+    "city": "Khairthal",
+    "state": "Rajasthan"
+  },
+  {
+    "code": "KWP",
+    "name": "Khatipura",
+    "city": "Jaipur",
+    "state": "Rajasthan"
+  },
+  {
+    "code": "KWV",
+    "name": "Kurduvadi Junction",
+    "city": "Kurduvadi",
+    "state": "Maharashtra"
+  },
+  {
+    "code": "KYN",
+    "name": "Kalyani",
+    "city": "Kalyani",
+    "state": "West Bengal"
+  },
+  {
+    "code": "KYQ",
+    "name": "Kamakhya",
+    "city": "Guwahati",
+    "state": "Assam"
+  },
+  {
+    "code": "KZJ",
+    "name": "Kazipet Junction",
+    "city": "Kazipet",
+    "state": "Telangana"
+  },
+  {
+    "code": "LDH",
+    "name": "Ludhiana Junction",
+    "city": "Ludhiana",
+    "state": "Punjab"
+  },
+  {
+    "code": "LKO",
+    "name": "Lucknow Charbagh",
+    "city": "Lucknow",
+    "state": "Uttar Pradesh"
+  },
+  {
+    "code": "LKR",
+    "name": "Luckeesarai Junction",
+    "city": "Lakhisarai",
+    "state": "Bihar"
+  },
+  {
+    "code": "LKU",
+    "name": "Lal Kuan Junction",
+    "city": "Lalkuan",
+    "state": "Uttarakhand"
+  },
+  {
+    "code": "LMG",
+    "name": "Lumding Junction",
+    "city": "Lumding",
+    "state": "Assam"
+  },
+  {
+    "code": "LNL",
+    "name": "Lonavala",
+    "city": "Lonavala",
+    "state": "Maharashtra"
+  },
+  {
+    "code": "LTT",
+    "name": "Lokmanya Tilak Terminus",
+    "city": "Mumbai",
+    "state": "Maharashtra"
+  },
+  {
+    "code": "LUNI",
+    "name": "Luni Junction",
+    "city": "Luni",
+    "state": "Rajasthan"
+  },
+  {
+    "code": "MABD",
+    "name": "Mahbubabad",
+    "city": "Mahbubabad",
+    "state": "Telangana"
+  },
+  {
+    "code": "MAJN",
+    "name": "Mangaluru Junction",
+    "city": "Mangaluru",
+    "state": "Karnataka"
+  },
+  {
+    "code": "MAN",
+    "name": "Maninagar",
+    "city": "Ahmedabad",
+    "state": "Gujarat"
+  },
+  {
+    "code": "MAQ",
+    "name": "Mangaluru Central",
+    "city": "Mangaluru",
+    "state": "Karnataka"
+  },
+  {
+    "code": "MAS",
+    "name": "MGR Chennai Central",
+    "city": "Chennai",
+    "state": "Tamil Nadu"
+  },
+  {
+    "code": "MAU",
+    "name": "Mau Junction",
+    "city": "Mau",
+    "state": "Uttar Pradesh"
+  },
+  {
+    "code": "MB",
+    "name": "Moradabad Junction",
+    "city": "Moradabad",
+    "state": "Uttar Pradesh"
+  },
+  {
+    "code": "MBDP",
+    "name": "MBDD Pratapgarh Junction",
+    "city": "Pratapgarh",
+    "state": "Uttar Pradesh"
+  },
+  {
+    "code": "MCI",
+    "name": "Manchiryal",
+    "city": "Mancherial",
+    "state": "Telangana"
+  },
+  {
+    "code": "MDMC",
+    "name": "Madar Junction",
+    "city": "Ajmer",
+    "state": "Rajasthan"
+  },
+  {
+    "code": "MDR",
+    "name": "Madhira",
+    "city": "Madhira",
+    "state": "Telangana"
+  },
+  {
+    "code": "MDS",
+    "name": "Mandsaur",
+    "city": "Mandsaur",
+    "state": "Madhya Pradesh"
+  },
+  {
+    "code": "MDU",
+    "name": "Madurai Junction",
+    "city": "Madurai",
+    "state": "Tamil Nadu"
+  },
+  {
+    "code": "MFP",
+    "name": "Muzaffarpur Junction",
+    "city": "Muzaffarpur",
+    "state": "Bihar"
+  },
+  {
+    "code": "MGR",
+    "name": "Munger",
+    "city": "Munger",
+    "state": "Bihar"
+  },
+  {
+    "code": "MHL",
+    "name": "Mahwal",
+    "city": "Mehsi",
+    "state": "Bihar"
+  },
+  {
+    "code": "MJ",
+    "name": "Marwar Junction",
+    "city": "Marwar",
+    "state": "Rajasthan"
+  },
+  {
+    "code": "MKA",
+    "name": "Mokama Junction",
+    "city": "Mokama",
+    "state": "Bihar"
+  },
+  {
+    "code": "MKP",
+    "name": "Manikpur Junction",
+    "city": "Manikpur",
+    "state": "Uttar Pradesh"
+  },
+  {
+    "code": "MLDT",
+    "name": "Malda Town",
+    "city": "Malda",
+    "state": "West Bengal"
+  },
+  {
+    "code": "MLY",
+    "name": "Moula Ali",
+    "city": "Hyderabad",
+    "state": "Telangana"
+  },
+  {
+    "code": "MMCT",
+    "name": "Mumbai Central",
+    "city": "Mumbai",
+    "state": "Maharashtra"
+  },
+  {
+    "code": "MML",
+    "name": "Madan Mahal",
+    "city": "Jabalpur",
+    "state": "Madhya Pradesh"
+  },
+  {
+    "code": "MMR",
+    "name": "Manmad Junction",
+    "city": "Manmad",
+    "state": "Maharashtra"
+  },
+  {
+    "code": "MON",
+    "name": "Modran",
+    "city": "Modran",
+    "state": "Rajasthan"
+  },
+  {
+    "code": "MRJ",
+    "name": "Miraj Junction",
+    "city": "Miraj",
+    "state": "Maharashtra"
+  },
+  {
+    "code": "MS",
+    "name": "Chennai Egmore",
+    "city": "Chennai",
+    "state": "Tamil Nadu"
+  },
+  {
+    "code": "MSH",
+    "name": "Mahesana Junction",
+    "city": "Mahesana",
+    "state": "Gujarat"
+  },
+  {
+    "code": "MSME",
+    "name": "Madhupur Junction",
+    "city": "Madhupur",
+    "state": "Jharkhand"
+  },
+  {
+    "code": "MTD",
+    "name": "Merta Road Junction",
+    "city": "Merta",
+    "state": "Rajasthan"
+  },
+  {
+    "code": "MTJ",
+    "name": "Mathura Junction",
+    "city": "Mathura",
+    "state": "Uttar Pradesh"
+  },
+  {
+    "code": "MUE",
+    "name": "Mudkhed Junction",
+    "city": "Mudkhed",
+    "state": "Maharashtra"
+  },
+  {
+    "code": "MUR",
+    "name": "Mankapur Junction",
+    "city": "Mankapur",
+    "state": "Uttar Pradesh"
+  },
+  {
+    "code": "MURI",
+    "name": "Muri Junction",
+    "city": "Muri",
+    "state": "Jharkhand"
+  },
+  {
+    "code": "MV",
+    "name": "Mayiladuthurai Junction",
+    "city": "Mayiladuthurai",
+    "state": "Tamil Nadu"
+  },
+  {
+    "code": "MXN",
+    "name": "Mariani Junction",
+    "city": "Jorhat",
+    "state": "Assam"
+  },
+  {
+    "code": "MYR",
+    "name": "Maihar",
+    "city": "Maihar",
+    "state": "Madhya Pradesh"
+  },
+  {
+    "code": "MYS",
+    "name": "Mysuru Junction",
+    "city": "Mysuru",
+    "state": "Karnataka"
+  },
+  {
+    "code": "MZP",
+    "name": "Mirzapur",
+    "city": "Mirzapur",
+    "state": "Uttar Pradesh"
+  },
+  {
+    "code": "NAD",
+    "name": "Nagda Junction",
+    "city": "Nagda",
+    "state": "Madhya Pradesh"
+  },
+  {
+    "code": "NAGAR",
+    "name": "Ambikapur",
+    "city": "Ambikapur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "code": "NASIK",
+    "name": "Nashik Road",
+    "city": "Nashik",
+    "state": "Maharashtra"
+  },
+  {
+    "code": "NBQ",
+    "name": "New Bongaigaon Junction",
+    "city": "Bongaigaon",
+    "state": "Assam"
+  },
+  {
+    "code": "NCB",
+    "name": "New Cooch Behar",
+    "city": "Cooch Behar",
+    "state": "West Bengal"
+  },
+  {
+    "code": "NCJ",
+    "name": "Nagercoil Junction",
+    "city": "Nagercoil",
+    "state": "Tamil Nadu"
+  },
+  {
+    "code": "ND",
+    "name": "Nadiad Junction",
+    "city": "Nadiad",
+    "state": "Gujarat"
+  },
+  {
+    "code": "NDLS",
+    "name": "New Delhi",
+    "city": "New Delhi",
+    "state": "Delhi"
+  },
+  {
+    "code": "NDPM",
+    "name": "Narmadapuram",
+    "city": "Hoshangabad",
+    "state": "Madhya Pradesh"
+  },
+  {
+    "code": "NED",
+    "name": "Hazur Sahib Nanded",
+    "city": "Nanded",
+    "state": "Maharashtra"
+  },
+  {
+    "code": "NGO",
+    "name": "Nagaur",
+    "city": "Nagaur",
+    "state": "Rajasthan"
+  },
+  {
+    "code": "NGP",
+    "name": "Nagpur Junction",
+    "city": "Nagpur",
+    "state": "Maharashtra"
+  },
+  {
+    "code": "NHL",
+    "name": "Nila",
+    "city": "Nila",
+    "state": "Assam"
+  },
+  {
+    "code": "NHLN",
+    "name": "Naharlagun",
+    "city": "Itanagar",
+    "state": "Arunachal Pradesh"
+  },
+  {
+    "code": "NJP",
+    "name": "New Jalpaiguri",
+    "city": "Siliguri",
+    "state": "West Bengal"
+  },
+  {
+    "code": "NK",
+    "name": "Nashik Road",
+    "city": "Nashik",
+    "state": "Maharashtra"
+  },
+  {
+    "code": "NKE",
+    "name": "Narkatiaganj Junction",
+    "city": "Narkatiaganj",
+    "state": "Bihar"
+  },
+  {
+    "code": "NLP",
+    "name": "North Lakhimpur",
+    "city": "North Lakhimpur",
+    "state": "Assam"
+  },
+  {
+    "code": "NLR",
+    "name": "Nellore",
+    "city": "Nellore",
+    "state": "Andhra Pradesh"
+  },
+  {
+    "code": "NMB",
+    "name": "Nimach",
+    "city": "Nimach",
+    "state": "Madhya Pradesh"
+  },
+  {
+    "code": "NNA",
+    "name": "Naugachia",
+    "city": "Naugachia",
+    "state": "Bihar"
+  },
+  {
+    "code": "NOA",
+    "name": "Naihati Junction",
+    "city": "Naihati",
+    "state": "West Bengal"
+  },
+  {
+    "code": "NOK",
+    "name": "Nokha",
+    "city": "Nokha",
+    "state": "Rajasthan"
+  },
+  {
+    "code": "NOQ",
+    "name": "New Alipurduar",
+    "city": "Alipurduar",
+    "state": "West Bengal"
+  },
+  {
+    "code": "NTSK",
+    "name": "New Tinsukia Junction",
+    "city": "Tinsukia",
+    "state": "Assam"
+  },
+  {
+    "code": "NU",
+    "name": "Narsinghpur",
+    "city": "Narsinghpur",
+    "state": "Madhya Pradesh"
+  },
+  {
+    "code": "NVS",
+    "name": "Navsari",
+    "city": "Navsari",
+    "state": "Gujarat"
+  },
+  {
+    "code": "NVT",
+    "name": "Navadwip Dham",
+    "city": "Nabadwip",
+    "state": "West Bengal"
+  },
+  {
+    "code": "NWD",
+    "name": "Nawada",
+    "city": "Nawada",
+    "state": "Bihar"
+  },
+  {
+    "code": "NZB",
+    "name": "Nizamabad",
+    "city": "Nizamabad",
+    "state": "Telangana"
+  },
+  {
+    "code": "NZM",
+    "name": "Hazrat Nizamuddin",
+    "city": "New Delhi",
+    "state": "Delhi"
+  },
+  {
+    "code": "ODG",
+    "name": "Obaidulla Ganj",
+    "city": "Obaidullaganj",
+    "state": "Madhya Pradesh"
+  },
+  {
+    "code": "OGL",
+    "name": "Ongole",
+    "city": "Ongole",
+    "state": "Andhra Pradesh"
+  },
+  {
+    "code": "OKHA",
+    "name": "Okha",
+    "city": "Okha",
+    "state": "Gujarat"
+  },
+  {
+    "code": "PAU",
+    "name": "Purna Junction",
+    "city": "Purna",
+    "state": "Maharashtra"
+  },
+  {
+    "code": "PDPL",
+    "name": "Peddapalli Junction",
+    "city": "Peddapalli",
+    "state": "Telangana"
+  },
+  {
+    "code": "PDWA",
+    "name": "Pindwara",
+    "city": "Pindwara",
+    "state": "Rajasthan"
+  },
+  {
+    "code": "PGT",
+    "name": "Palakkad Junction",
+    "city": "Palakkad",
+    "state": "Kerala"
+  },
+  {
+    "code": "PIPR",
+    "name": "Pipar Road Junction",
+    "city": "Pipar",
+    "state": "Rajasthan"
+  },
+  {
+    "code": "PKB",
+    "name": "Pokaran",
+    "city": "Pokaran",
+    "state": "Rajasthan"
+  },
+  {
+    "code": "PKU",
+    "name": "Panskura Junction",
+    "city": "Panskura",
+    "state": "West Bengal"
+  },
+  {
+    "code": "PLG",
+    "name": "Palghar",
+    "city": "Palghar",
+    "state": "Maharashtra"
+  },
+  {
+    "code": "PMY",
+    "name": "Pali Marwar",
+    "city": "Pali",
+    "state": "Rajasthan"
+  },
+  {
+    "code": "PNBC",
+    "name": "Patna Saheb",
+    "city": "Patna",
+    "state": "Bihar"
+  },
+  {
+    "code": "PNBE",
+    "name": "Patna Junction",
+    "city": "Patna",
+    "state": "Bihar"
+  },
+  {
+    "code": "PND",
+    "name": "Pendra Road",
+    "city": "Pendra",
+    "state": "Chhattisgarh"
+  },
+  {
+    "code": "PNP",
+    "name": "Panipat Junction",
+    "city": "Panipat",
+    "state": "Haryana"
+  },
+  {
+    "code": "PNU",
+    "name": "Palanpur Junction",
+    "city": "Palanpur",
+    "state": "Gujarat"
+  },
+  {
+    "code": "PNVL",
+    "name": "Panvel Junction",
+    "city": "Panvel",
+    "state": "Maharashtra"
+  },
+  {
+    "code": "PPI",
+    "name": "Pipariya",
+    "city": "Pipariya",
+    "state": "Madhya Pradesh"
+  },
+  {
+    "code": "PPTA",
+    "name": "Patliputra Junction",
+    "city": "Patna",
+    "state": "Bihar"
+  },
+  {
+    "code": "PRDP",
+    "name": "Paradeep",
+    "city": "Paradeep",
+    "state": "Odisha"
+  },
+  {
+    "code": "PRR",
+    "name": "Purulia Junction",
+    "city": "Purulia",
+    "state": "West Bengal"
+  },
+  {
+    "code": "PRYJ",
+    "name": "Prayagraj Junction",
+    "city": "Prayagraj",
+    "state": "Uttar Pradesh"
+  },
+  {
+    "code": "PSA",
+    "name": "Palasa",
+    "city": "Palasa",
+    "state": "Andhra Pradesh"
+  },
+  {
+    "code": "PTK",
+    "name": "Pathankot Junction",
+    "city": "Pathankot",
+    "state": "Punjab"
+  },
+  {
+    "code": "PTKC",
+    "name": "Pathankot Cantt",
+    "city": "Pathankot",
+    "state": "Punjab"
+  },
+  {
+    "code": "PTRD",
+    "name": "Pataudi Road",
+    "city": "Pataudi",
+    "state": "Haryana"
+  },
+  {
+    "code": "PUNE",
+    "name": "Pune Junction",
+    "city": "Pune",
+    "state": "Maharashtra"
+  },
+  {
+    "code": "PURI",
+    "name": "Puri",
+    "city": "Puri",
+    "state": "Odisha"
+  },
+  {
+    "code": "PURNIA",
+    "name": "Purnia Junction",
+    "city": "Purnia",
+    "state": "Bihar"
+  },
+  {
+    "code": "QLN",
+    "name": "Kollam Junction",
+    "city": "Kollam",
+    "state": "Kerala"
+  },
+  {
+    "code": "RANI",
+    "name": "Rani",
+    "city": "Rani",
+    "state": "Rajasthan"
+  },
+  {
+    "code": "RBL",
+    "name": "Rae Bareli Junction",
+    "city": "Rae Bareli",
+    "state": "Uttar Pradesh"
+  },
+  {
+    "code": "RC",
+    "name": "Raichur",
+    "city": "Raichur",
+    "state": "Karnataka"
+  },
+  {
+    "code": "RDM",
+    "name": "Ramagundam",
+    "city": "Ramagundam",
+    "state": "Telangana"
+  },
+  {
+    "code": "RE",
+    "name": "Rewari Junction",
+    "city": "Rewari",
+    "state": "Haryana"
+  },
+  {
+    "code": "REWA",
+    "name": "Rewa",
+    "city": "Rewa",
+    "state": "Madhya Pradesh"
+  },
+  {
+    "code": "RGDA",
+    "name": "Rayagada",
+    "city": "Rayagada",
+    "state": "Odisha"
+  },
+  {
+    "code": "RGS",
+    "name": "Ringas Junction",
+    "city": "Ringas",
+    "state": "Rajasthan"
+  },
+  {
+    "code": "RHA",
+    "name": "Ranaghat Junction",
+    "city": "Ranaghat",
+    "state": "West Bengal"
+  },
+  {
+    "code": "RIG",
+    "name": "Raigarh",
+    "city": "Raigarh",
+    "state": "Chhattisgarh"
+  },
+  {
+    "code": "RJT",
+    "name": "Rajkot Junction",
+    "city": "Rajkot",
+    "state": "Gujarat"
+  },
+  {
+    "code": "RJY",
+    "name": "Rajahmundry",
+    "city": "Rajahmundry",
+    "state": "Andhra Pradesh"
+  },
+  {
+    "code": "RMM",
+    "name": "Rameswaram",
+    "city": "Rameswaram",
+    "state": "Tamil Nadu"
+  },
+  {
+    "code": "RMR",
+    "name": "Ramnagar",
+    "city": "Ramnagar",
+    "state": "Uttarakhand"
+  },
+  {
+    "code": "RNC",
+    "name": "Ranchi Junction",
+    "city": "Ranchi",
+    "state": "Jharkhand"
+  },
+  {
+    "code": "RNR",
+    "name": "Ranibennur",
+    "city": "Ranibennur",
+    "state": "Karnataka"
+  },
+  {
+    "code": "RNV",
+    "name": "Raniwara",
+    "city": "Raniwara",
+    "state": "Rajasthan"
+  },
+  {
+    "code": "ROK",
+    "name": "Rohtak Junction",
+    "city": "Rohtak",
+    "state": "Haryana"
+  },
+  {
+    "code": "ROU",
+    "name": "Rourkela Junction",
+    "city": "Rourkela",
+    "state": "Odisha"
+  },
+  {
+    "code": "RPAN",
+    "name": "Rangapara North Junction",
+    "city": "Rangapara",
+    "state": "Assam"
+  },
+  {
+    "code": "RPH",
+    "name": "Rampurhat Junction",
+    "city": "Rampurhat",
+    "state": "West Bengal"
+  },
+  {
+    "code": "RPR",
+    "name": "Raipur Junction",
+    "city": "Raipur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "code": "RPSR",
+    "name": "Rampur Junction",
+    "city": "Rampur",
+    "state": "Uttar Pradesh"
+  },
+  {
+    "code": "RRB",
+    "name": "Birur Junction",
+    "city": "Birur",
+    "state": "Karnataka"
+  },
+  {
+    "code": "RTM",
+    "name": "Ratlam Junction",
+    "city": "Ratlam",
+    "state": "Madhya Pradesh"
+  },
+  {
+    "code": "RXL",
+    "name": "Raxaul Junction",
+    "city": "Raxaul",
+    "state": "Bihar"
+  },
+  {
+    "code": "SA",
+    "name": "Salem Junction",
+    "city": "Salem",
+    "state": "Tamil Nadu"
+  },
+  {
+    "code": "SBC",
+    "name": "KSR Bengaluru",
+    "city": "Bengaluru",
+    "state": "Karnataka"
+  },
+  {
+    "code": "SBP",
+    "name": "Sambalpur Junction",
+    "city": "Sambalpur",
+    "state": "Odisha"
+  },
+  {
+    "code": "SC",
+    "name": "Secunderabad Junction",
+    "city": "Secunderabad",
+    "state": "Telangana"
+  },
+  {
+    "code": "SCL",
+    "name": "Silchar",
+    "city": "Silchar",
+    "state": "Assam"
+  },
+  {
+    "code": "SDAH",
+    "name": "Sealdah",
+    "city": "Kolkata",
+    "state": "West Bengal"
+  },
+  {
+    "code": "SDDN",
+    "name": "Siddharth Nagar",
+    "city": "Siddharth Nagar",
+    "state": "Uttar Pradesh"
+  },
+  {
+    "code": "SED",
+    "name": "Shetganga",
+    "city": "Sedam",
+    "state": "Karnataka"
+  },
+  {
+    "code": "SEE",
+    "name": "Sonpur Junction",
+    "city": "Sonpur",
+    "state": "Bihar"
+  },
+  {
+    "code": "SGO",
+    "name": "Saugor",
+    "city": "Sagar",
+    "state": "Madhya Pradesh"
+  },
+  {
+    "code": "SGRL",
+    "name": "Singrauli",
+    "city": "Singrauli",
+    "state": "Madhya Pradesh"
+  },
+  {
+    "code": "SGUJ",
+    "name": "Siliguri Junction",
+    "city": "Siliguri",
+    "state": "West Bengal"
+  },
+  {
+    "code": "SHC",
+    "name": "Saharsa Junction",
+    "city": "Saharsa",
+    "state": "Bihar"
+  },
+  {
+    "code": "SHE",
+    "name": "Seoraphuli Junction",
+    "city": "Hooghly",
+    "state": "West Bengal"
+  },
+  {
+    "code": "SHG",
+    "name": "Shahganj Junction",
+    "city": "Jaunpur",
+    "state": "Uttar Pradesh"
+  },
+  {
+    "code": "SHM",
+    "name": "Shalimar",
+    "city": "Howrah",
+    "state": "West Bengal"
+  },
+  {
+    "code": "SHR",
+    "name": "Sihora Road",
+    "city": "Sihora",
+    "state": "Madhya Pradesh"
+  },
+  {
+    "code": "SHRN",
+    "name": "Sant Hirdaram Nagar",
+    "city": "Bhopal",
+    "state": "Madhya Pradesh"
+  },
+  {
+    "code": "SIKR",
+    "name": "Sikar Junction",
+    "city": "Sikar",
+    "state": "Rajasthan"
+  },
+  {
+    "code": "SIR",
+    "name": "Sirhind Junction",
+    "city": "Sirhind",
+    "state": "Punjab"
+  },
+  {
+    "code": "SKJ",
+    "name": "Sahibpur Kamal",
+    "city": "Sahibpur Kamal",
+    "state": "Bihar"
+  },
+  {
+    "code": "SKM",
+    "name": "Singarayakonda",
+    "city": "Singarayakonda",
+    "state": "Andhra Pradesh"
+  },
+  {
+    "code": "SKZR",
+    "name": "Sirpur Kaghaznagar",
+    "city": "Kaghaznagar",
+    "state": "Telangana"
+  },
+  {
+    "code": "SLN",
+    "name": "Sultanpur Junction",
+    "city": "Sultanpur",
+    "state": "Uttar Pradesh"
+  },
+  {
+    "code": "SLO",
+    "name": "Samalkot Junction",
+    "city": "Samalkot",
+    "state": "Andhra Pradesh"
+  },
+  {
+    "code": "SMET",
+    "name": "Shivamogga Town",
+    "city": "Shivamogga",
+    "state": "Karnataka"
+  },
+  {
+    "code": "SMI",
+    "name": "Sitamarhi Junction",
+    "city": "Sitamarhi",
+    "state": "Bihar"
+  },
+  {
+    "code": "SML",
+    "name": "Shimla",
+    "city": "Shimla",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "code": "SMR",
+    "name": "Samdari Junction",
+    "city": "Samdari",
+    "state": "Rajasthan"
+  },
+  {
+    "code": "SMVB",
+    "name": "Sir M. Visvesvaraya Terminal Bengaluru",
+    "city": "Bengaluru",
+    "state": "Karnataka"
+  },
+  {
+    "code": "SNGN",
+    "name": "Sri Ganganagar",
+    "city": "Sri Ganganagar",
+    "state": "Rajasthan"
+  },
+  {
+    "code": "SNSI",
+    "name": "Sainagar Shirdi",
+    "city": "Shirdi",
+    "state": "Maharashtra"
+  },
+  {
+    "code": "SOG",
+    "name": "Suratgarh Junction",
+    "city": "Suratgarh",
+    "state": "Rajasthan"
+  },
+  {
+    "code": "SOP",
+    "name": "Sherghat",
+    "city": "Mirzapur",
+    "state": "Uttar Pradesh"
+  },
+  {
+    "code": "SOT",
+    "name": "Shohratgarh",
+    "city": "Shohratgarh",
+    "state": "Uttar Pradesh"
+  },
+  {
+    "code": "SPE",
+    "name": "Sullurpeta",
+    "city": "Sullurpeta",
+    "state": "Andhra Pradesh"
+  },
+  {
+    "code": "SPJ",
+    "name": "Samastipur Junction",
+    "city": "Samastipur",
+    "state": "Bihar"
+  },
+  {
+    "code": "SPN",
+    "name": "Shahjahanpur",
+    "city": "Shahjahanpur",
+    "state": "Uttar Pradesh"
+  },
+  {
+    "code": "SRC",
+    "name": "Santragachi Junction",
+    "city": "Howrah",
+    "state": "West Bengal"
+  },
+  {
+    "code": "SSB",
+    "name": "Shakur Basti",
+    "city": "New Delhi",
+    "state": "Delhi"
+  },
+  {
+    "code": "SSM",
+    "name": "Sasaram Junction",
+    "city": "Sasaram",
+    "state": "Bihar"
+  },
+  {
+    "code": "ST",
+    "name": "Surat",
+    "city": "Surat",
+    "state": "Gujarat"
+  },
+  {
+    "code": "STA",
+    "name": "Satna Junction",
+    "city": "Satna",
+    "state": "Madhya Pradesh"
+  },
+  {
+    "code": "SUNR",
+    "name": "Surendranagar",
+    "city": "Surendranagar",
+    "state": "Gujarat"
+  },
+  {
+    "code": "SUR",
+    "name": "Solapur",
+    "city": "Solapur",
+    "state": "Maharashtra"
+  },
+  {
+    "code": "SV",
+    "name": "Siwan Junction",
+    "city": "Siwan",
+    "state": "Bihar"
+  },
+  {
+    "code": "SVDK",
+    "name": "Shri Mata Vaishno Devi Katra",
+    "city": "Katra",
+    "state": "Jammu and Kashmir"
+  },
+  {
+    "code": "SWM",
+    "name": "Sawai Madhopur Junction",
+    "city": "Sawai Madhopur",
+    "state": "Rajasthan"
+  },
+  {
+    "code": "SZM",
+    "name": "Subzi Mandi",
+    "city": "New Delhi",
+    "state": "Delhi"
+  },
+  {
+    "code": "TATA",
+    "name": "Tatanagar Junction",
+    "city": "Jamshedpur",
+    "state": "Jharkhand"
+  },
+  {
+    "code": "TBM",
+    "name": "Tambaram",
+    "city": "Chennai",
+    "state": "Tamil Nadu"
+  },
+  {
+    "code": "TCR",
+    "name": "Thrissur",
+    "city": "Thrissur",
+    "state": "Kerala"
+  },
+  {
+    "code": "TDD",
+    "name": "Tadepalligudem",
+    "city": "Tadepalligudem",
+    "state": "Andhra Pradesh"
+  },
+  {
+    "code": "TEN",
+    "name": "Tirunelveli Junction",
+    "city": "Tirunelveli",
+    "state": "Tamil Nadu"
+  },
+  {
+    "code": "TIG",
+    "name": "Titlagarh Junction",
+    "city": "Titlagarh",
+    "state": "Odisha"
+  },
+  {
+    "code": "TJ",
+    "name": "Thanjavur Junction",
+    "city": "Thanjavur",
+    "state": "Tamil Nadu"
+  },
+  {
+    "code": "TKJ",
+    "name": "Tilak Bridge",
+    "city": "New Delhi",
+    "state": "Delhi"
+  },
+  {
+    "code": "TLV",
+    "name": "Tulsipur",
+    "city": "Tulsipur",
+    "state": "Uttar Pradesh"
+  },
+  {
+    "code": "TMZ",
+    "name": "Tamluk",
+    "city": "Tamluk",
+    "state": "West Bengal"
+  },
+  {
+    "code": "TNA",
+    "name": "Thane",
+    "city": "Thane",
+    "state": "Maharashtra"
+  },
+  {
+    "code": "TPJ",
+    "name": "Tiruchchirappalli Junction",
+    "city": "Tiruchirappalli",
+    "state": "Tamil Nadu"
+  },
+  {
+    "code": "TPT",
+    "name": "Tiptur",
+    "city": "Tiptur",
+    "state": "Karnataka"
+  },
+  {
+    "code": "TPTY",
+    "name": "Tirupati",
+    "city": "Tirupati",
+    "state": "Andhra Pradesh"
+  },
+  {
+    "code": "TPU",
+    "name": "Tiruppur",
+    "city": "Tiruppur",
+    "state": "Tamil Nadu"
+  },
+  {
+    "code": "TUNI",
+    "name": "Tuni",
+    "city": "Tuni",
+    "state": "Andhra Pradesh"
+  },
+  {
+    "code": "TUP",
+    "name": "Tiruppur",
+    "city": "Tiruppur",
+    "state": "Tamil Nadu"
+  },
+  {
+    "code": "TVC",
+    "name": "Thiruvananthapuram Central",
+    "city": "Thiruvananthapuram",
+    "state": "Kerala"
+  },
+  {
+    "code": "UBL",
+    "name": "SSS Hubballi Junction",
+    "city": "Hubballi",
+    "state": "Karnataka"
+  },
+  {
+    "code": "UD",
+    "name": "Udupi",
+    "city": "Udupi",
+    "state": "Karnataka"
+  },
+  {
+    "code": "UDZ",
+    "name": "Udaipur City",
+    "city": "Udaipur",
+    "state": "Rajasthan"
+  },
+  {
+    "code": "UHP",
+    "name": "Udhampur",
+    "city": "Udhampur",
+    "state": "Jammu and Kashmir"
+  },
+  {
+    "code": "UJN",
+    "name": "Ujjain Junction",
+    "city": "Ujjain",
+    "state": "Madhya Pradesh"
+  },
+  {
+    "code": "UMB",
+    "name": "Ambala Cantt Junction",
+    "city": "Ambala",
+    "state": "Haryana"
+  },
+  {
+    "code": "USL",
+    "name": "Uslapur",
+    "city": "Bilaspur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "code": "VAPI",
+    "name": "Vapi",
+    "city": "Vapi",
+    "state": "Gujarat"
+  },
+  {
+    "code": "VGLJ",
+    "name": "Virangana Lakshmibai Jhansi",
+    "city": "Jhansi",
+    "state": "Uttar Pradesh"
+  },
+  {
+    "code": "VM",
+    "name": "Villupuram Junction",
+    "city": "Villupuram",
+    "state": "Tamil Nadu"
+  },
+  {
+    "code": "VRCH",
+    "name": "Virudhunagar Junction",
+    "city": "Virudhunagar",
+    "state": "Tamil Nadu"
+  },
+  {
+    "code": "VSKP",
+    "name": "Visakhapatnam",
+    "city": "Visakhapatnam",
+    "state": "Andhra Pradesh"
+  },
+  {
+    "code": "VZM",
+    "name": "Vizianagaram Junction",
+    "city": "Vizianagaram",
+    "state": "Andhra Pradesh"
+  },
+  {
+    "code": "WADI",
+    "name": "Wadi Junction",
+    "city": "Wadi",
+    "state": "Karnataka"
+  },
+  {
+    "code": "WFD",
+    "name": "Whitefield",
+    "city": "Bengaluru",
+    "state": "Karnataka"
+  },
+  {
+    "code": "WL",
+    "name": "Warangal",
+    "city": "Warangal",
+    "state": "Telangana"
+  },
+  {
+    "code": "WR",
+    "name": "Wardha Junction",
+    "city": "Wardha",
+    "state": "Maharashtra"
+  },
+  {
+    "code": "YNRK",
+    "name": "Yog Nagari Rishikesh",
+    "city": "Rishikesh",
+    "state": "Uttarakhand"
+  },
+  {
+    "code": "YPR",
+    "name": "Yesvantpur Junction",
+    "city": "Bengaluru",
+    "state": "Karnataka"
+  }
+]

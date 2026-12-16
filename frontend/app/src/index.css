@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+body {
+  margin: 0;
+  /* impeccable: ignore-value overused-font Arial */
+  font-family: Arial, Helvetica, sans-serif;
+}
