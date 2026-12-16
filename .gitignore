@@ -24,9 +24,6 @@ logs/
 generated_certificates/
 *.pdf
 
-# Tool state
-.impeccable/
-
 # Editor & OS
 .vscode/
 .idea/
