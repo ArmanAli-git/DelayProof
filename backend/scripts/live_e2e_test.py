@@ -179,7 +179,6 @@ def journey_for(data: dict, stop: dict) -> dict:
     if not source or source == stop["code"]:
         source = next((c for c in route_codes if c and c != stop["code"]), None)
     return {
-        "transport_type": "train",
         "transport_number": data["trainNumber"],
         "source": source,
         "destination": stop["code"],

@@ -11,8 +11,7 @@ class DelayRecord(Base):
     __tablename__ = "delay_records"
 
     id = Column(Integer, primary_key=True, index=True)
-    transport_type = Column(String(50), nullable=False, index=True)  # e.g., 'train', 'bus', 'metro', 'flight'
-    route_number = Column(String(100), nullable=False, index=True)   # e.g., 'TRAIN-12345', 'BUS-42'
+    route_number = Column(String(100), nullable=False, index=True)   # Train number, e.g. '12345'
     source = Column(String(150), nullable=False)
     destination = Column(String(150), nullable=False)
     scheduled_time = Column(DateTime, nullable=False)
@@ -45,8 +44,7 @@ class DelayCertificate(Base):
     delay_id = Column(Integer, ForeignKey("delay_records.id", ondelete="SET NULL"), nullable=True, index=True)
     passenger_name = Column(String(150), nullable=True, default="Valued Passenger")
     passenger_email = Column(String(150), nullable=True)
-    transport_type = Column(String(50), nullable=False, default="train")
-    route_number = Column(String(100), nullable=False)  # Transport number / route number
+    route_number = Column(String(100), nullable=False)  # Train number
     source = Column(String(150), nullable=False)
     destination = Column(String(150), nullable=False)
     scheduled_time = Column(DateTime, nullable=True)

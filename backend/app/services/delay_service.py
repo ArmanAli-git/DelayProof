@@ -125,7 +125,6 @@ def check_delay_status(db: Session, request: DelayCheckRequest) -> DelayCheckRes
     actual_dt = actual_aware.replace(tzinfo=None)
 
     db_record = DelayRecord(
-        transport_type=request.transport_type,
         route_number=request.transport_number,
         source=request.source,
         destination=request.destination,
@@ -139,13 +138,12 @@ def check_delay_status(db: Session, request: DelayCheckRequest) -> DelayCheckRes
     db.commit()
     db.refresh(db_record)
 
-    message = f"{request.transport_type.capitalize()} {request.transport_number} verified with {delay_minutes} minutes delay."
+    message = f"Train {request.transport_number} verified with {delay_minutes} minutes delay."
 
     return DelayCheckResponse(
         delay_id=db_record.id,
         id=db_record.id,
         transport_number=request.transport_number,
-        transport_type=request.transport_type,
         source=request.source,
         destination=request.destination,
         journey_date=request.journey_date,
@@ -167,7 +165,6 @@ def get_delay_by_id(db: Session, delay_id: int) -> Optional[DelayRecord]:
 
 def create_delay_record(db: Session, delay_data: DelayCreate) -> DelayRecord:
     db_record = DelayRecord(
-        transport_type=delay_data.transport_type,
         route_number=delay_data.route_number,
         source=delay_data.source,
         destination=delay_data.destination,

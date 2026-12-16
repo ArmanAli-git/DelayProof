@@ -11,7 +11,6 @@ from tests.conftest import client
 
 
 REQUEST = {
-    "transport_type": "train",
     "transport_number": "12345",
     "source": "DADN",
     "destination": "SVDK",

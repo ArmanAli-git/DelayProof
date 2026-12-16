@@ -8,7 +8,6 @@ client = TestClient(app)
 
 
 BASE_REQUEST = {
-    "transport_type": "train",
     "transport_number": "12919",
     "source": "DADN",
     "destination": "SVDK",

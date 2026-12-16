@@ -113,7 +113,6 @@ def issue_delay_certificate(
     cert_data_for_pdf = {
         "certificate_id": cert_id,
         "passenger_name": passenger_name or "Valued Passenger",
-        "transport_type": delay_record.transport_type,
         "transport_number": delay_record.route_number,
         "source": delay_record.source,
         "destination": delay_record.destination,
@@ -140,7 +139,6 @@ def issue_delay_certificate(
         delay_id=delay_record.id,
         passenger_name=passenger_name or "Valued Passenger",
         passenger_email=passenger_email,
-        transport_type=delay_record.transport_type,
         route_number=delay_record.route_number,
         source=delay_record.source,
         destination=delay_record.destination,
@@ -245,7 +243,6 @@ def issue_certificate(db: Session, cert_data: CertificateCreate) -> DelayCertifi
     cert_data_for_pdf = {
         "certificate_id": cert_id,
         "passenger_name": cert_data.passenger_name,
-        "transport_type": cert_data.transport_type,
         "transport_number": cert_data.route_number,
         "source": cert_data.source or "N/A",
         "destination": cert_data.destination or "N/A",
@@ -265,7 +262,6 @@ def issue_certificate(db: Session, cert_data: CertificateCreate) -> DelayCertifi
         certificate_id=cert_id,
         passenger_name=cert_data.passenger_name,
         passenger_email=cert_data.passenger_email,
-        transport_type=cert_data.transport_type,
         route_number=cert_data.route_number,
         source=cert_data.source or "N/A",
         destination=cert_data.destination or "N/A",

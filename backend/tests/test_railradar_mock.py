@@ -18,7 +18,6 @@ from tests.conftest import TestingSessionLocal, client
 
 
 REQUEST = {
-    "transport_type": "train",
     "transport_number": "12919",
     "source": "DADN",
     "destination": "SVDK",

@@ -13,7 +13,6 @@ def setup_verified_delay_record(route: str = "CERT-TR-100", delay_mins: int = 55
     db = TestingSessionLocal()
     now = datetime.now()
     record = DelayRecord(
-        transport_type="train",
         route_number=route,
         source="Sealdah",
         destination="New Delhi",
@@ -36,7 +35,6 @@ def setup_on_time_delay_record(route: str = "CERT-BUS-100") -> int:
     db = TestingSessionLocal()
     now = datetime.now()
     record = DelayRecord(
-        transport_type="bus",
         route_number=route,
         source="Station A",
         destination="Station B",
@@ -265,7 +263,6 @@ def test_11_complete_end_to_end_flow(mock_get_timing):
     check_res = client.post(
         "/api/check-delay",
         json={
-            "transport_type": "train",
             "transport_number": "E2E-12345",
             "source": "SDAH",
             "destination": "NDLS",

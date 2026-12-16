@@ -65,7 +65,7 @@ def generate_certificate_pdf(
     Generate a professional A4 PDF Delay Certificate using ReportLab.
     
     :param cert_data: Dictionary containing certificate details:
-                      certificate_id, transport_type, transport_number,
+                      certificate_id, transport_number,
                       source, destination, journey_date, scheduled_arrival,
                       actual_arrival, delay_minutes, status, issued_at,
                       verification_code, verification_url, passenger_name.
@@ -250,7 +250,6 @@ def generate_certificate_pdf(
         story.append(Spacer(1, 14))
 
         # 3. Main Journey & Delay Details Card
-        t_type = str(cert_data.get("transport_type", "Train")).capitalize()
         t_number = str(cert_data.get("transport_number", cert_data.get("route_number", "N/A")))
         src = str(cert_data.get("source", "N/A"))
         dst = str(cert_data.get("destination", "N/A"))
@@ -289,7 +288,7 @@ def generate_certificate_pdf(
 
         journey_rows = [
             [Paragraph("Passenger Name", label_style), Paragraph(passenger, val_style)],
-            [Paragraph("Transport Service", label_style), Paragraph(f"<b>{t_type} {t_number}</b>", val_bold_style)],
+            [Paragraph("Train Number", label_style), Paragraph(f"<b>{t_number}</b>", val_bold_style)],
             [Paragraph("Route", label_style), Paragraph(f"<b>{src}</b> → <b>{dst}</b>", val_bold_style)],
             [Paragraph("Journey Date", label_style), Paragraph(j_date, val_style)],
             [Paragraph("Scheduled Arrival", label_style), Paragraph(sched_time, val_style)],

@@ -428,26 +428,6 @@ function LandingPage({ onNavigate, stats }) {
 
 // ---------- generate page ----------
 
-function ToggleGroup({ options, value, onChange }) {
-  return (
-    <div className="grid gap-2" style={{ gridTemplateColumns: `repeat(${options.length}, minmax(0,1fr))` }}>
-      {options.map((opt) => (
-        <button
-          key={opt}
-          type="button"
-          onClick={() => onChange(opt)}
-          className={`rounded-lg border px-3 py-2 text-sm font-medium transition-colors ${value === opt
-              ? "border-[#002147] bg-[#002147] text-white font-bold"
-              : "border-slate-200 text-slate-600 hover:bg-slate-50"
-            }`}
-        >
-          {opt}
-        </button>
-      ))}
-    </div>
-  );
-}
-
 function Field({ label, children, optional }) {
   return (
     <div>
@@ -513,10 +493,6 @@ function GeneratePage({ active, onNavigate, form, setForm, onGenerate, loading, 
             />
           </Field>
 
-          <Field label="Travel Mode">
-            <ToggleGroup options={["Train"]} value={form.mode} onChange={(v) => setForm((f) => ({ ...f, mode: v }))} />
-          </Field>
-
           <SearchableStationSelect
             label="From Station"
             value={form.from}
@@ -540,7 +516,7 @@ function GeneratePage({ active, onNavigate, form, setForm, onGenerate, loading, 
             />
           </Field>
 
-          <Field label="Train Number" optional>
+          <Field label="Train Number">
             <input
               className={inputClass}
               placeholder="e.g. 12837"
@@ -725,7 +701,6 @@ function CertificatePreviewPage({ active, onNavigate, certificate }) {
 
     <div style="margin-top: 20px;">
       <div class="row"><span>Passenger Name</span><span>${certificate.passenger}</span></div>
-      <div class="row"><span>Mode of Travel</span><span>${certificate.mode}</span></div>
       <div class="row"><span>From</span><span>${stationLabel(certificate.from)}</span></div>
       <div class="row"><span>To</span><span>${stationLabel(certificate.to)}</span></div>
       <div class="row"><span>Date of Journey</span><span>${certificate.date}</span></div>
@@ -821,7 +796,6 @@ function CertificatePreviewPage({ active, onNavigate, certificate }) {
 
           <div className="mt-5 border-t border-b border-slate-100 py-2">
             {row("Passenger Name", certificate.passenger)}
-            {row("Mode of Travel", certificate.mode)}
             {row("From", stationLabel(certificate.from))}
             {row("To", stationLabel(certificate.to))}
             {row("Date of Journey", certificate.date)}
@@ -1164,7 +1138,6 @@ export default function App() {
   const [form, setForm] = useState({
     passenger: "",
     email: "",
-    mode: "Train",
     from: "HWH",
     to: "SDAH",
     date: new Date().toISOString().split("T")[0],
@@ -1211,7 +1184,6 @@ export default function App() {
     try {
       // Step 1: Verify delay with backend
       const delayReq = {
-        transport_type: "train",
         transport_number: form.trainNumber.trim(),
         source: form.from,
         destination: form.to,
@@ -1249,7 +1221,6 @@ export default function App() {
         id: certData.certificate_id,
         certificateCode: certData.certificate_code,
         passenger: form.passenger.trim(),
-        mode: "Train",
         from: certData.source || form.from,
         to: certData.destination || form.to,
         date: certData.journey_date || form.date,

@@ -58,7 +58,6 @@ def create_certificate(
             certificate_id=cert.certificate_id,
             delay_id=cert.delay_id,
             status=cert.status,
-            transport_type=cert.transport_type,
             transport_number=cert.route_number,
             source=cert.source,
             destination=cert.destination,

@@ -50,7 +50,6 @@ def test_demo_certificate_verification_distinction(monkeypatch):
 
     # Check delay via demo mode
     check_res = client.post("/api/check-delay", json={
-        "transport_type": "train",
         "transport_number": "DEMO-999",
         "source": "SDAH",
         "destination": "NDLS",

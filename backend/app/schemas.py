@@ -24,15 +24,14 @@ class ProjectStatusResponse(BaseModel):
 # ----------------------------------------------------
 
 class DelayCheckRequest(BaseModel):
-    transport_type: str = Field(..., description="Type of transport: train, bus, metro, flight", json_schema_extra={"example": "train"})
-    transport_number: str = Field(..., description="Route or transport service number", json_schema_extra={"example": "12345"})
+    transport_number: str = Field(..., description="Train number", json_schema_extra={"example": "12345"})
     source: str = Field(..., description="Starting station or stop", json_schema_extra={"example": "Central Station"})
     destination: str = Field(..., description="Destination station or stop", json_schema_extra={"example": "North Terminal"})
     journey_date: str = Field(..., description="Journey date in YYYY-MM-DD format", json_schema_extra={"example": "2026-08-18"})
     scheduled_arrival: str = Field(..., description="Scheduled arrival time (e.g. '10:00' or '10:00:00')", json_schema_extra={"example": "10:00"})
     actual_arrival: str = Field(..., description="Actual arrival time (e.g. '10:45' or '10:45:00')", json_schema_extra={"example": "10:45"})
 
-    @field_validator("transport_type", "transport_number", "source", "destination")
+    @field_validator("transport_number", "source", "destination")
     @classmethod
     def validate_non_empty_string(cls, v: str, info) -> str:
         if not isinstance(v, str) or not v.strip():
@@ -116,7 +115,6 @@ class DelayCheckResponse(BaseModel):
     delay_id: Optional[int] = Field(None, description="Database record ID of the created delay record")
     id: Optional[int] = Field(None, description="Database record ID of the created delay record (alias)")
     transport_number: str
-    transport_type: Optional[str] = Field(default="train", description="Transport type")
     source: str
     destination: str
     journey_date: str
@@ -134,7 +132,6 @@ class DelayCheckResponse(BaseModel):
 # ----------------------------------------------------
 
 class DelayCreate(BaseModel):
-    transport_type: str = Field(..., json_schema_extra={"example": "train"})
     route_number: str = Field(..., json_schema_extra={"example": "TRAIN-12345"})
     source: str = Field(..., json_schema_extra={"example": "Central Station"})
     destination: str = Field(..., json_schema_extra={"example": "North Terminal"})
@@ -147,7 +144,6 @@ class DelayCreate(BaseModel):
 
 class DelayResponse(BaseModel):
     id: int
-    transport_type: str
     route_number: str
     source: str
     destination: str
@@ -178,7 +174,6 @@ class CertificateIssueRequest(BaseModel):
 class CertificateCreate(BaseModel):
     passenger_name: str = Field(..., json_schema_extra={"example": "Alice Johnson"})
     passenger_email: Optional[str] = Field(None, json_schema_extra={"example": "alice@example.com"})
-    transport_type: str = Field(..., json_schema_extra={"example": "train"})
     route_number: str = Field(..., json_schema_extra={"example": "TRAIN-12345"})
     source: Optional[str] = Field(None, json_schema_extra={"example": "Central Station"})
     destination: Optional[str] = Field(None, json_schema_extra={"example": "North Terminal"})
@@ -193,8 +188,7 @@ class CertificateResponse(BaseModel):
     certificate_id: str = Field(..., description="Unique certificate identifier, e.g. TDC-2026-000001")
     delay_id: Optional[int] = Field(None, description="Linked delay record ID")
     status: str = Field(default="verified", description="Certificate verification status")
-    transport_type: Optional[str] = Field(default="train", description="Type of transport")
-    transport_number: str = Field(..., description="Transport number / route number")
+    transport_number: str = Field(..., description="Train number")
     source: str = Field(..., description="Origin location / station")
     destination: str = Field(..., description="Destination location / station")
     journey_date: Optional[str] = Field(None, description="Date of the journey")
