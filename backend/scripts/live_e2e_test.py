@@ -23,6 +23,7 @@ headers; the run aborts before starting if it is below --min-quota.
 from __future__ import annotations
 
 import argparse
+import math
 import sys
 from datetime import datetime
 from pathlib import Path
@@ -72,6 +73,11 @@ def parse_instant(value: str) -> datetime:
     return datetime.fromisoformat(value.replace("Z", "+00:00"))
 
 
+def minutes_late(diff_seconds: float) -> int:
+    """Mirrors the backend's rule: nearest minute, matching RailRadar's delayArrival."""
+    return max(0, math.floor(diff_seconds / 60 + 0.5))
+
+
 class RailRadar:
     """Thin live-status client that tracks quota from response headers."""
 
@@ -119,7 +125,7 @@ def observed_stops(data: dict) -> list[dict]:
             "sched": sched,
             "actual": actual,
             # mirrors the backend's own arithmetic exactly
-            "delay": max(0, int((actual - sched).total_seconds() // 60)),
+            "delay": minutes_late((actual - sched).total_seconds()),
             "railradar_delay": stop.get("delayArrival"),
         })
     return out
@@ -240,7 +246,7 @@ def scenario_a(api: str, rr: RailRadar, data: dict, stop: dict, rep: Report) -> 
     if not rep.check(f"destination {stop['code']} still on route", stop_now is not None):
         return
     sched, actual = parse_instant(stop_now["scheduledArrival"]), parse_instant(stop_now["actualArrival"])
-    independent = max(0, int((actual - sched).total_seconds() // 60))
+    independent = minutes_late((actual - sched).total_seconds())
     rep.check("certificate delay_minutes == delay recomputed from RailRadar observed times",
               cert.get("delay_minutes") == independent,
               f"cert={cert.get('delay_minutes')} railradar={independent}")
@@ -248,10 +254,10 @@ def scenario_a(api: str, rr: RailRadar, data: dict, stop: dict, rep: Report) -> 
               cert.get("delay_minutes") == stop["delay"],
               f"cert={cert.get('delay_minutes')} discovery={stop['delay']}")
     rr_field = stop_now.get("delayArrival")
-    if rr_field is not None and rr_field != independent:
-        print(f"  NOTE  RailRadar's own delayArrival field says {rr_field} while its "
-              f"scheduled/actual timestamps compute {independent} "
-              f"(rounding vs floor); certificate uses the timestamp-derived {independent}.")
+    if rr_field is not None:
+        rep.check("certificate delay_minutes == RailRadar's own delayArrival field",
+                  cert.get("delay_minutes") == rr_field,
+                  f"cert={cert.get('delay_minutes')} railradar={rr_field}")
 
     r = requests.get(f"{api}/api/delays/{delay_id}", timeout=20)
     if rep.check("GET /api/delays/{id} -> 200", r.status_code == 200, f"http {r.status_code}"):

@@ -1,5 +1,6 @@
 import logging
 import json
+import math
 from datetime import datetime, date, timedelta
 from typing import List, Optional, Tuple
 from sqlalchemy.orm import Session
@@ -9,6 +10,11 @@ from app.schemas import DelayCreate, DelayCheckRequest, DelayCheckResponse
 from app.services.railradar_client import RailRadarError, get_journey_timing
 
 logger = logging.getLogger(__name__)
+
+
+def _minutes_late(diff_seconds: float) -> int:
+    """Whole minutes late, rounded to nearest so figures match RailRadar's delayArrival."""
+    return max(0, math.floor(diff_seconds / 60 + 0.5))
 
 
 def _parse_journey_date(date_str: str) -> date:
@@ -65,7 +71,7 @@ def calculate_delay(
                 f"{scheduled_arrival_str} without crossing midnight."
             )
     diff_seconds = (actual_dt - scheduled_dt).total_seconds()
-    diff_minutes = max(0, int(diff_seconds // 60))
+    diff_minutes = _minutes_late(diff_seconds)
     status_val = "verified" if diff_minutes > 0 else "on_time"
     return diff_minutes, status_val, scheduled_dt, actual_dt
 
@@ -85,10 +91,7 @@ def recalculate_record_delay(delay_record: DelayRecord) -> int:
         if (scheduled_dt - actual_dt).total_seconds() > 12 * 3600:
             actual_dt += timedelta(days=1)
     diff_seconds = (actual_dt - scheduled_dt).total_seconds()
-    return max(0, int(diff_seconds // 60))
-
-
-logger = logging.getLogger(__name__)
+    return _minutes_late(diff_seconds)
 
 
 def check_delay_status(db: Session, request: DelayCheckRequest) -> DelayCheckResponse:
@@ -111,7 +114,7 @@ def check_delay_status(db: Session, request: DelayCheckRequest) -> DelayCheckRes
     actual_aware = datetime.fromisoformat(railradar_data["actual_arrival"].replace("Z", "+00:00"))
 
     diff_seconds = (actual_aware - scheduled_aware).total_seconds()
-    delay_minutes = max(0, int(diff_seconds // 60))
+    delay_minutes = _minutes_late(diff_seconds)
     status_val = "verified" if delay_minutes >= 10 else "on_time"
 
     audit_metadata = railradar_data.get("audit", {})

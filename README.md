@@ -19,6 +19,7 @@ React frontend → FastAPI backend → PostgreSQL → RailRadar REST API.
 - Used strictly for live train running status; only explicitly **observed** arrival timing data is accepted.
 - Auth: `Authorization: Bearer <RAILRADAR_API_KEY>` header.
 - Eligibility: a certificate is issued **only** for RailRadar-verified delays of **10+ minutes**, enforced at the service boundary.
+- Delay figures are **rounded to the nearest minute** (`delay_service._minutes_late`), matching RailRadar's own `delayArrival` field, so a certificate never disagrees with the number the provider displays. Rounding is applied in all three delay-computation paths, not just the RailRadar one.
 - Every check stores structured audit metadata (provider, endpoint, request/response summary) in `DelayRecord.reason`.
 - `DEMO_MODE=True` mocks a 45-minute delay for local testing; demo certificates are distinctly labelled `demo_verified` in the database, API responses, PDFs, and verification endpoints.
 
@@ -48,7 +49,7 @@ React frontend → FastAPI backend → PostgreSQL → RailRadar REST API.
 
 ## 3. Project Status
 
-- Backend: **54 pytest tests passing** (mocked RailRadar scenarios, certificate/PDF/QR, demo-vs-real separation, fail-closed config errors) — run from `backend/`: `uv run pytest tests/`.
+- Backend: **58 pytest tests passing** (mocked RailRadar scenarios, certificate/PDF/QR, demo-vs-real separation, fail-closed config errors, minute-rounding parity with RailRadar) — run from `backend/`: `uv run pytest tests/`.
 - Frontend: `npm run build` and `npm run lint` clean.
 - Pending: **Phase 3 — final deployment configuration and execution.**
 
@@ -68,7 +69,7 @@ live status** to prove the delay on the issued certificate matches RailRadar's o
 timestamps. It also confirms a sub-10-minute journey is refused and that no certificate is
 persisted for it.
 
-Costs about 4 RailRadar requests per run and aborts if the monthly balance falls below 20
+Costs about 2–4 RailRadar requests per run and aborts if the monthly balance falls below 20
 (`--min-quota`). Off-peak there may be no train late enough to certify — RailRadar only
 certifies observed data, so that is correct behaviour, not a failure.
 

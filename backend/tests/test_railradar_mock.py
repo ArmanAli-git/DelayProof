@@ -168,6 +168,34 @@ def test_successful_verification_persists_structured_audit(mock_get_timing):
         db.close()
 
 
+# RailRadar reports delayArrival rounded to the nearest minute. Certificates must round
+# the same way, otherwise the two sources disagree by up to a minute at the 10-minute gate.
+@pytest.mark.parametrize(
+    ("actual_arrival", "minutes", "status"),
+    [
+        ("20:41:56", 12, "verified"),  # 11m56s -> the "12" RailRadar displays
+        ("20:39:40", 10, "verified"),  # 9m40s now crosses the gate, as RailRadar shows it
+        ("20:39:20", 9, "on_time"),    # 9m20s stays below the gate
+        ("20:30:20", 0, "on_time"),    # 20s late rounds down to zero
+    ],
+)
+@patch("app.services.delay_service.get_journey_timing")
+def test_delay_rounds_to_nearest_minute_matching_railradar(
+    mock_get_timing, actual_arrival, minutes, status
+):
+    mock_get_timing.return_value = {
+        "scheduled_arrival": "2026-11-02T20:30:00+05:30",
+        "actual_arrival": f"2026-11-02T{actual_arrival}+05:30",
+        "audit": {"schema_version": 1, "provider": "RailRadar"},
+    }
+
+    result = client.post("/api/check-delay", json=REQUEST)
+
+    assert result.status_code == 200
+    assert result.json()["delay_minutes"] == minutes
+    assert result.json()["status"] == status
+
+
 @pytest.mark.parametrize(
     ("status_code", "code"),
     [(422, "journey_not_verifiable"), (503, "railradar_unavailable"), (504, "railradar_timeout"), (502, "railradar_unexpected_response")],
